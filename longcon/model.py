@@ -21,7 +21,7 @@ class Model:
         start = time.time()
         for wait in (2, 8, 20, None):
             try:
-                with urllib.request.urlopen(ask, timeout=900) as r: answer = json.load(r)["choices"][0]["message"]
+                with urllib.request.urlopen(ask, timeout=3600) as r: answer = json.load(r)["choices"][0]["message"]
                 break
             except urllib.error.HTTPError as e:
                 detail = e.read().decode(errors="replace")[:300]
