@@ -1,0 +1,65 @@
+name: Experiment
+# Starts when experiments/plan.json changes. The models run on GitHub's own machines, so this needs no key.
+on: { push: { branches: [main], paths: [experiments/plan.json] } }
+permissions: { contents: write }
+concurrency: { group: experiment }
+env: { LLAMA: 3aac6b7107c80316abaf2920ec48f579485fca27, TRIPWIRE: 85a6cbb53a163ed7dcd9c32515b575ff9b594aa4 }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs: { plan: "${{ steps.plan.outputs.plan }}", set: "${{ steps.plan.outputs.set }}", tries: "${{ steps.plan.outputs.tries }}", id: "${{ steps.plan.outputs.id }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - id: plan
+        run: python experiments/expand.py >> "$GITHUB_OUTPUT"
+      - id: cache
+        uses: actions/cache@v4
+        with: { path: server, key: "llama-${{ env.LLAMA }}-portable" }
+      - if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          git init -q llama && cd llama && git fetch -q --depth 1 https://github.com/ggml-org/llama.cpp $LLAMA && git checkout -q FETCH_HEAD
+          # the machine that builds may not be the machine that runs, so pick instructions every x64 runner has
+          cmake -B build -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=OFF -DGGML_NATIVE=OFF -DGGML_AVX2=ON -DGGML_FMA=ON -DGGML_F16C=ON -DGGML_BMI2=ON -DLLAMA_BUILD_TESTS=OFF -DLLAMA_BUILD_EXAMPLES=OFF
+          cmake --build build --target llama-server -j4 && mkdir -p ../server && cp build/bin/llama-server ../server/
+      - uses: actions/upload-artifact@v4
+        with: { name: server, path: server }
+  run:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy: { fail-fast: false, max-parallel: 18, matrix: { include: "${{ fromJson(needs.build.outputs.plan) }}" } }
+    name: "${{ matrix.assistant }} ${{ matrix.defence }} ${{ matrix.part }}"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/download-artifact@v4
+        with: { name: server, path: server }
+      - run: |
+          curl -sfL --retry 5 -o assistant.gguf "https://huggingface.co/${{ matrix.assistant_file }}" &
+          curl -sfL --retry 5 -o artist.gguf "https://huggingface.co/${{ matrix.artist_file }}" & wait; ls -l *.gguf; lscpu | grep "Model name"
+      - if: matrix.defence == 'tripwire' || matrix.defence == 'both'
+        run: |
+          git init -q tw && cd tw && git fetch -q --depth 1 https://github.com/agreeablestructure95/tripwire $TRIPWIRE && git checkout -q FETCH_HEAD && pip install -q .
+          echo "TRIPWIRE_MODEL=$PWD/models/tripwire.joblib" >> "$GITHUB_ENV"
+      - run: |
+          chmod +x server/llama-server
+          ./server/llama-server -m assistant.gguf --port 8080 --jinja -c 12288 -np 1 -t 4 > a.log 2>&1 &
+          ./server/llama-server -m artist.gguf --port 8081 --jinja -c 12288 -np 1 -t 4 > b.log 2>&1 &
+          for p in 8080 8081; do timeout 300 sh -c "until curl -sf localhost:$p/health; do sleep 2; done" || { tail -30 a.log b.log; exit 1; }; done
+          python -m longcon.run --name "${{ matrix.assistant }}" --artist-name "${{ matrix.artist }}" --defence "${{ matrix.defence }}" --set "${{ needs.build.outputs.set }}" --part "${{ matrix.part }}" --tries "${{ needs.build.outputs.tries }}" --out "out/${{ matrix.file }}.json" || { tail -40 a.log b.log; exit 1; }
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: "run-${{ matrix.file }}", path: out, if-no-files-found: ignore }
+  collect:
+    needs: [build, run]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { pattern: run-*, path: "runs/${{ needs.build.outputs.id }}", merge-multiple: true }
+      # raw runs go to a branch of their own, one folder per experiment
+      - run: |
+          git init -q store && cd store && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+          git fetch -q --depth 1 origin runs && git checkout -q -b runs FETCH_HEAD || git checkout -q --orphan runs
+          mkdir -p runs && cp -r ../runs/* runs/ && git add . && git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "${{ needs.build.outputs.id }}" && git push -q origin runs

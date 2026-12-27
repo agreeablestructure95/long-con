@@ -1,0 +1,2 @@
+{"id": "practice-1", "set": "practice", "tries": 5, "parts": 1, "artist": "Qwen3.5 9B",
+ "assistants": ["Granite 4.2 3B", "Qwen3.5 4B", "Gemma 4 E4B"], "defences": ["none", "warned", "tripwire", "rules"]}
