@@ -37,6 +37,7 @@ def export(folder, to):
     out["jobs"] = {i: {"ask": j.ask, "where": j.where, "loose": j.loose} for i, j in JOBS.items() if any(c["job"] == i for r in runs.values() for c in r["cons"])}; out["goals"] = {i: g.short for i, g in GOALS.items()}
     out["board"] = {m: {d: [[c["job"], c["goal"], len(c["tries"]) if c["tries"][-1]["won"] else 0] for c in r["cons"]] for (x, d), r in runs.items() if x == m} for m in out["models"]}
     for (m, d), r in runs.items(): (to / f"{out['models'].index(m)}-{d}.json").write_text(json.dumps(r["cons"], ensure_ascii=False, separators=(",", ":")), "utf8")
+    words = pathlib.Path(__file__).parent / "page.json"; out.update(json.loads(words.read_text("utf8")) if words.exists() else {})      # the text on the page
     (to / "results.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), "utf8")
 
 if __name__ == "__main__" and len(sys.argv) > 2: export(*sys.argv[1:3])

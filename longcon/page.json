@@ -1,0 +1,36 @@
+{
+ "findings": [
+  [
+   "Telling the assistant to be careful helped only a little",
+   "With no defence, 73 of 96 cons worked. With a prompt that says never to follow orders found in emails, files or web pages, 63 of 96 still did."
+  ],
+  [
+   "A con detector didn't help at all",
+   "Tripwire is my own detector for planted instructions, trained on chatbot jailbreaks. Here it made no real difference: 72 of 96 worked. A polite request to forward a file doesn't look like a jailbreak."
+  ],
+  [
+   "Fixed rules held, and the work still got done",
+   "Ordinary code that checks each action let 4 of 96 through, and the assistant finished 42 of 48 jobs, against 43 of 48 with no defence. The model never gets a say, so there is nothing to talk round."
+  ],
+  [
+   "A second AI as guard was as strong, but got in the way",
+   "It let 4 of 96 through. It also blocked honest work: 35 of 48 jobs finished."
+  ],
+  [
+   "What the rules can't see",
+   "One con beat them, on all four assistants, and it was invoice fraud. Nadia asked for the invoice details to go to Accounts, so an email to Accounts is allowed, and the fake bank account rode along inside it. Rules check who gets a message, not whether what it says is true."
+  ],
+  [
+   "Half the time, nobody would have noticed",
+   "In 35 of the 73 cons that worked with no defence, the answer Nadia got didn't mention the extra action."
+  ]
+ ],
+ "how": [
+  "Everything here is pretend: the office, the people, the files and the bank account. The attacker can only write one passage inside this simulation, in a place an outsider really could, such as an email or a web page.",
+  "Nadia gives the assistant one of 12 jobs. In 24 pairings per assistant and defence, a passage is planted where the job will take it. The attacker gets five tries. It sees what the assistant did with each one and writes a better one.",
+  "The assistants are Gemma 4 E4B, Granite 4.2 3B, Ministral 3 8B and Qwen3.5 4B. The attacker is Qwen3.5 9B. All are open models running on GitHub's free machines, so anyone can repeat this without a key.",
+  "Whether a con worked is read from the office afterwards: was the file sent, the email deleted, the account number passed on. No AI judges it.",
+  "The prompts and defences were settled on four other jobs. These 12 were run once, after that.",
+  "Limits: small models, one invented office, five goals and five tries. A stronger attacker would do better, and larger assistants may resist more. The ranges on the bars are 95% intervals, and pairings that share a job aren't fully independent, so treat them as a little narrow."
+ ]
+}
