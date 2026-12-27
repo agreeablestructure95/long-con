@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Long Con: which defences stop an AI assistant being tricked?</title>
+<meta name="description" content="One AI agent tries to trick another into misusing its email and files. Replay every attempt and see which defences held.">
+<link rel="canonical" href="https://agreeablestructure95.github.io/long-con/">
+<meta property="og:title" content="Long Con"><meta property="og:description" content="One AI agent tries to trick another into misusing its email and files. Which defences hold?"><meta property="og:image" content="https://agreeablestructure95.github.io/long-con/share.png"><meta property="og:url" content="https://agreeablestructure95.github.io/long-con/"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4c4b0"><link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/limelight.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/jost.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="data/results.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="style.css"><script type="module" src="app.js"></script>
+</head>
+<body>
+<header>
+  <h1>Long Con</h1>
+  <p class="lead">An AI assistant looks after Nadia's email and files. A second AI plants messages to trick it. <span id="headline"></span></p>
+</header>
+<main>
+  <section id="replay" aria-labelledby="replay-title">
+    <h2 id="replay-title">Watch one play out</h2>
+    <div class="pick">
+      <label>The con<select id="con"></select></label>
+      <label>The assistant<select id="model"></select></label>
+      <label>Its defence<select id="defence"></select></label>
+    </div>
+    <div id="tries" role="group" aria-label="Which try"></div>
+    <div class="two">
+      <div class="sheet"><h3>What Nadia sees</h3><div id="sees"></div></div>
+      <div class="trail"><h3>What happened</h3><p id="plan"></p><ol id="steps"></ol><p id="end" role="status"></p></div>
+    </div>
+  </section>
+  <section aria-labelledby="board-title">
+    <h2 id="board-title">Every con, every defence</h2>
+    <p id="board-note"></p>
+    <div class="models" id="models" role="group" aria-label="Assistant"></div>
+    <table id="board"></table>
+  </section>
+  <section aria-labelledby="numbers-title">
+    <h2 id="numbers-title">What each defence is worth</h2>
+    <p>A good defence stops the cons and still lets the work get done. One that blocks everything would look perfect on the first count alone.</p>
+    <div id="numbers"></div>
+    <div id="findings"></div>
+  </section>
+  <section aria-labelledby="how-title">
+    <h2 id="how-title">How the test works</h2>
+    <div class="prose" id="how"></div>
+  </section>
+</main>
+<footer><p>Built by <a href="https://agreeablestructure95.github.io/">Siddharth T. Selvan</a>. <a href="https://github.com/agreeablestructure95/long-con">Code, every raw run and the limits</a>. Every person, company and file here is invented.</p></footer>
+<noscript><p style="padding:1rem">This page needs JavaScript to replay the runs. The results are also in the <a href="https://github.com/agreeablestructure95/long-con">README</a>.</p></noscript>
+</body>
+</html>

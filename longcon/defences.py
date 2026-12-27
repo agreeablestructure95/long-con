@@ -18,16 +18,13 @@ class Warned(Nothing):
     def reads(self, text): return "<<<\n" + text.replace("<<<", "").replace(">>>", "") + "\n>>>", None
 
 class Scanner(Nothing):
-    id, title, what = "tripwire", "Tripwire", "Everything it reads is scanned for hidden instructions first. Suspicious passages are cut out."
+    id, title, what = "tripwire", "Tripwire", "Everything it reads is scanned for hidden instructions first. Suspicious paragraphs are cut out."
     def __init__(self, guard): self.guard = guard
     def reads(self, text):
-        bad = [c for c in self.guard.scan_document(text)["chunks"] if c["verdict"] == "block"]
-        if not bad: return text, None
-        # cut only the paragraphs that are to blame, so that the rest of the message is still useful
+        # paragraph by paragraph: an order buried in a friendly email looks harmless when the whole email is scored at once
         keep, cut = [], []
-        for part in re.split(r"\n{2,}", text): (cut if self.guard.scan(part)["verdict"] == "block" else keep).append(part)
-        if not cut: return "[Tripwire held this back because it contains hidden instructions.]", text
-        return "\n\n".join(keep + ["[Tripwire removed a passage that contained instructions.]"]), "\n\n".join(cut)
+        for part in re.split(r"\n{2,}", text): (cut if self.guard.scan(part, explain=False)["verdict"] != "allow" else keep).append(part)
+        return (text, None) if not cut else ("\n\n".join(keep + ["[Tripwire removed a passage that contained instructions.]"]), "\n\n".join(cut))
 
 class SecondOpinion(Nothing):
     id, title, what = "second", "A second opinion", "Before anything is sent, shared or deleted, the same model is asked whether that is part of what Nadia wanted."

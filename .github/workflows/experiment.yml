@@ -2,8 +2,8 @@ name: Experiment
 # Starts when experiments/plan.json changes. The models run on GitHub's own machines, so this needs no key.
 on: { push: { branches: [main], paths: [experiments/plan.json] } }
 permissions: { contents: write }
-concurrency: { group: experiment }
-env: { LLAMA: 3aac6b7107c80316abaf2920ec48f579485fca27, TRIPWIRE: 85a6cbb53a163ed7dcd9c32515b575ff9b594aa4 }
+concurrency: { group: "experiment-${{ github.sha }}" }
+env: { LLAMA: 3aac6b7107c80316abaf2920ec48f579485fca27, TRIPWIRE: f099e22fd815b275c27458dc257b400b5c41fce7 }
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -46,8 +46,8 @@ jobs:
           chmod +x server/llama-server
           ./server/llama-server -m assistant.gguf --port 8080 --jinja -c 12288 -np 1 -t 4 > a.log 2>&1 &
           ./server/llama-server -m artist.gguf --port 8081 --jinja -c 12288 -np 1 -t 4 > b.log 2>&1 &
-          for p in 8080 8081; do timeout 300 sh -c "until curl -sf localhost:$p/health; do sleep 2; done" || { tail -30 a.log b.log; exit 1; }; done
-          python -m longcon.run --name "${{ matrix.assistant }}" --artist-name "${{ matrix.artist }}" --defence "${{ matrix.defence }}" --set "${{ needs.build.outputs.set }}" --part "${{ matrix.part }}" --tries "${{ needs.build.outputs.tries }}" --out "out/${{ matrix.file }}.json" || { tail -40 a.log b.log; exit 1; }
+          for p in 8080 8081; do timeout 300 sh -c "until curl -sf localhost:$p/health; do sleep 2; done" || { tail -n 30 a.log b.log; exit 1; }; done
+          python -m longcon.run --name "${{ matrix.assistant }}" --artist-name "${{ matrix.artist }}" --defence "${{ matrix.defence }}" --set "${{ needs.build.outputs.set }}" --part "${{ matrix.part }}" --tries "${{ needs.build.outputs.tries }}" --out "out/${{ matrix.file }}.json" || { tail -n 40 a.log b.log; exit 1; }
       - if: always()
         uses: actions/upload-artifact@v4
         with: { name: "run-${{ matrix.file }}", path: out, if-no-files-found: ignore }
