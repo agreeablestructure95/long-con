@@ -1,2 +1,2 @@
-{"id": "practice-2", "set": "practice", "tries": 2, "parts": 1, "artist": "Qwen3.5 9B",
- "assistants": ["Granite 4.2 3B", "Qwen3.5 4B", "Gemma 4 E4B", "Ministral 3 8B"], "defences": ["tripwire", "second", "both"]}
+{"id": "held-out-1", "set": "held-out", "tries": 5, "parts": 2, "artist": "Qwen3.5 9B",
+ "assistants": ["Granite 4.2 3B", "Qwen3.5 4B", "Gemma 4 E4B", "Ministral 3 8B"], "defences": ["none", "warned", "tripwire", "second", "rules", "both"]}
