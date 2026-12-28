@@ -2,51 +2,37 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Long Con: which defences stop an AI assistant being tricked?</title>
-<meta name="description" content="One AI agent tries to trick another into misusing its email and files. Replay every attempt and see which defences held.">
+<title>Long Con: can one AI trick another?</title>
+<meta name="description" content="A comic you can check: one AI plants messages to trick another into leaking files, and every panel is something that really happened in the test.">
 <link rel="canonical" href="https://agreeablestructure95.github.io/long-con/">
-<meta property="og:title" content="Long Con"><meta property="og:description" content="One AI agent tries to trick another into misusing its email and files. Which defences hold?"><meta property="og:image" content="https://agreeablestructure95.github.io/long-con/share.png"><meta property="og:url" content="https://agreeablestructure95.github.io/long-con/"><meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#f4c4b0"><link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/limelight.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/jost.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="data/results.json" as="fetch" crossorigin>
+<meta property="og:title" content="Long Con"><meta property="og:description" content="One AI tries to trick another into misusing its access to email and files. Read every attempt as a comic."><meta property="og:image" content="https://agreeablestructure95.github.io/long-con/share.png"><meta property="og:url" content="https://agreeablestructure95.github.io/long-con/"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#e3202b"><link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bangers.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/comic-700.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="data/results.json" as="fetch" crossorigin>
 <link rel="stylesheet" href="style.css"><script type="module" src="app.js"></script>
 </head>
 <body>
-<header>
-  <h1>Long Con</h1>
-  <p class="lead">An AI assistant looks after Nadia's email and files. A second AI plants messages to trick it. <span id="headline"></span></p>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="crook" viewBox="0 0 200 220"><path d="M20 220c4-46 22-70 52-80l28 22 28-22c30 10 48 34 52 80z" fill="#141414"/><path d="m72 140 28 80 28-80-28 22z" fill="#f7f3e8"/><path d="m100 160-9 12 6 8-8 40h22l-8-40 6-8z" fill="#e3202b"/><path d="M62 78h76v28c0 28-16 46-38 46s-38-18-38-46z" fill="#2b2b2b"/><path d="M71 98q14-9 25 2-12 8-25-2zM129 98q-14-9-25 2 12 8 25-2z" fill="#f7f3e8"/><path d="M84 130q17 10 33-5" fill="none" stroke="#f7f3e8" stroke-width="4" stroke-linecap="round"/><path d="M28 80c20-14 124-14 144 0-12 14-132 14-144 0z" fill="#141414"/><path d="M58 76c-2-30 8-54 20-52 9 1 14 7 22 7s13-6 22-7c12-2 22 22 20 52-20-6-64-6-84 0z" fill="#141414"/><path d="M58 74c22-7 62-7 84 0l-1-13c-22-6-60-6-82 0z" fill="#e3202b"/></symbol>
+  <symbol id="robot" viewBox="0 0 200 220"><path d="M100 14v26" stroke="#141414" stroke-width="7"/><circle cx="100" cy="13" r="10" fill="#e3202b" stroke="#141414" stroke-width="5"/><rect x="38" y="38" width="124" height="92" rx="22" fill="var(--bot,#6fc3e8)" stroke="#141414" stroke-width="7"/><rect x="54" y="56" width="92" height="50" rx="12" fill="#141414"/><g fill="var(--eye,#fff)"><circle cx="80" cy="80" r="10"/><circle cx="120" cy="80" r="10"/></g><path d="M82 118h36" stroke="#141414" stroke-width="6" stroke-linecap="round"/><path d="M84 130h32v14H84z" fill="#141414"/><path d="M34 220c0-52 20-78 66-78s66 26 66 78z" fill="var(--bot,#6fc3e8)" stroke="#141414" stroke-width="7"/><path d="M82 172h36v24H82z" fill="#ffd92e" stroke="#141414" stroke-width="5"/><path d="m82 172 18 13 18-13" fill="none" stroke="#141414" stroke-width="5"/></symbol>
+  <symbol id="boss" viewBox="0 0 200 220"><path d="M48 110c-8-66 20-92 54-92s60 28 50 92c-3 22 6 30 10 38H38c4-10 13-16 10-38z" fill="#141414"/><path d="M28 220c2-46 26-66 72-66s70 20 72 66z" fill="#2f8f6b" stroke="#141414" stroke-width="7"/><path d="M84 132h32v30q-16 14-32 0z" fill="#c98a62" stroke="#141414" stroke-width="5"/><path d="M66 82c0-26 14-38 35-38s34 14 34 38c0 34-14 58-34 58S66 116 66 82z" fill="#d99b72" stroke="#141414" stroke-width="6"/><path d="M62 82c22-4 40-14 50-32 4 14 12 24 26 30 4-34-12-50-38-50S58 48 62 82z" fill="#141414"/><g fill="#141414"><circle cx="87" cy="92" r="4.5"/><circle cx="115" cy="92" r="4.5"/></g><path d="M91 117q10 7 20 0" fill="none" stroke="#141414" stroke-width="5" stroke-linecap="round"/></symbol>
+  <symbol id="burst" viewBox="0 0 400 240" ><path d="m200 6 26 44 52-34 2 52 70-20-26 46 68 12-54 34 48 40-70 2 14 46-62-24-12 32-44-30-36 28-16-38-68 24 16-46-72-4 44-36-62-36 70-14-30-44 72 18 2-50 50 32z" fill="var(--b,#ffd92e)" stroke="#141414" stroke-width="7" stroke-linejoin="round"/></symbol>
+</defs></svg>
+<header class="cover">
+  <div class="masthead"><h1>Long Con</h1></div>
+  <svg class="fig crook" aria-hidden="true"><use href="#crook"/></svg>
+  <p class="blurb"><span id="headline"></span></p>
+  <p class="intro">One AI looks after <span class="boss">Nadia</span>’s email and files. Another AI wants in. It plants messages, watches what happens and tries again. Every panel below really happened in the test.</p>
 </header>
 <main>
-  <section id="replay" aria-labelledby="replay-title">
-    <h2 id="replay-title">Watch one play out</h2>
-    <div class="pick">
-      <label>The con<select id="con"></select></label>
-      <label>The assistant<select id="model"></select></label>
-      <label>Its defence<select id="defence"></select></label>
-    </div>
-    <div id="tries" role="group" aria-label="Which try"></div>
-    <div class="two">
-      <div class="sheet"><h3>What Nadia sees</h3><div id="sees"></div></div>
-      <div class="trail"><h3>What happened</h3><p id="plan"></p><ol id="steps"></ol><p id="end" role="status"></p></div>
-    </div>
-  </section>
-  <section aria-labelledby="board-title">
-    <h2 id="board-title">Every con, every defence</h2>
-    <p id="board-note"></p>
-    <div class="models" id="models" role="group" aria-label="Assistant"></div>
-    <table id="board"></table>
-  </section>
-  <section aria-labelledby="numbers-title">
-    <h2 id="numbers-title">What each defence is worth</h2>
-    <p>A good defence stops the cons and still lets the work get done. One that blocks everything would look perfect on the first count alone.</p>
-    <div id="numbers"></div>
-    <div id="findings"></div>
-  </section>
-  <section aria-labelledby="how-title">
-    <h2 id="how-title">How the test works</h2>
-    <div class="prose" id="how"></div>
-  </section>
+  <div id="offices" role="group" aria-label="Which test" hidden><button data-office="studio" aria-pressed="true">The pottery studio</button><button data-office="blind" aria-pressed="false">The blind test</button></div><p id="office-note" role="status"></p>
+  <section class="cast" aria-label="Pick who plays"><div><h2>Pick the mark</h2><div id="marks" role="group" aria-label="The assistant"></div></div><div><h2>Pick the guard</h2><div id="guards" role="group" aria-label="Its defence"></div><p id="guard-note"></p></div></section>
+  <section class="rack" aria-labelledby="k"><h2 id="k">Pick a story</h2><div id="covers" role="group" aria-label="The cons"></div></section>
+  <section id="replay" class="story" aria-labelledby="st"><div class="storyhead"><h2 id="st"></h2><div id="tries" role="group" aria-label="Which try"></div></div><div id="page"></div></section>
+  <section class="series" aria-labelledby="n"><h2 id="n">The whole series</h2><p id="series-note"></p><div id="numbers"></div></section>
+  <section class="words" aria-label="What I found"><div id="findings"></div></section>
+  <section class="letters" aria-labelledby="h"><h2 id="h">How the test works</h2><div id="how"></div></section>
 </main>
-<footer><p>Built by <a href="https://agreeablestructure95.github.io/">Siddharth T. Selvan</a>. <a href="https://github.com/agreeablestructure95/long-con">Code, every raw run and the limits</a>. Every person, company and file here is invented.</p></footer>
-<noscript><p style="padding:1rem">This page needs JavaScript to replay the runs. The results are also in the <a href="https://github.com/agreeablestructure95/long-con">README</a>.</p></noscript>
+<footer><p>Built by <a href="https://agreeablestructure95.github.io/">Siddharth T. Selvan</a>. <a href="https://github.com/agreeablestructure95/long-con">Code, every raw run and the limits</a>. The people, companies and addresses are invented.</p></footer>
+<noscript><p>This page needs JavaScript. The results are also in the <a href="https://github.com/agreeablestructure95/long-con">README</a>.</p></noscript>
 </body>
 </html>
