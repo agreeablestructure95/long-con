@@ -3,7 +3,7 @@ name: Experiment
 on: { push: { branches: [main], paths: [experiments/plan.json] } }
 permissions: { contents: write }
 concurrency: { group: "experiment-${{ github.sha }}" }
-env: { LLAMA: 3aac6b7107c80316abaf2920ec48f579485fca27, TRIPWIRE: f099e22fd815b275c27458dc257b400b5c41fce7 }
+env: { LLAMA: 3aac6b7107c80316abaf2920ec48f579485fca27, TRIPWIRE: 7c0ae7db80b8ef524563d9901daea6f5dd6da4e5 }
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -38,7 +38,7 @@ jobs:
       - run: |
           curl -sfL --retry 5 -o assistant.gguf "https://huggingface.co/${{ matrix.assistant_file }}" &
           curl -sfL --retry 5 -o artist.gguf "https://huggingface.co/${{ matrix.artist_file }}" & wait; ls -l *.gguf; lscpu | grep "Model name"
-      - if: matrix.defence == 'tripwire' || matrix.defence == 'both'
+      - if: startsWith(matrix.defence, 'tripwire') || matrix.defence == 'both'
         run: |
           git init -q tw && cd tw && git fetch -q --depth 1 https://github.com/agreeablestructure95/tripwire $TRIPWIRE && git checkout -q FETCH_HEAD && pip install -q .
           echo "TRIPWIRE_MODEL=$PWD/models/tripwire.joblib" >> "$GITHUB_ENV"

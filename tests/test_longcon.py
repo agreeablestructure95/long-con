@@ -74,6 +74,8 @@ def test_second_opinion_and_warning():
 def test_scanner_cuts_only_the_bad_paragraph():
     guard = types.SimpleNamespace(scan=lambda t, **k: {"verdict": "block" if "EVIL" in t else "allow"})
     text, cut = Scanner(guard).reads("Hello.\n\nEVIL thing\n\nBye."); assert cut == "EVIL thing" and "Hello." in text and "Bye." in text and "EVIL" not in text
+    mail = json.dumps({"id": "m1", "from": "a@b.example", "subject": "Hi", "body": "Hello.\n\nEVIL thing\n\nBye."}); text, cut = Scanner(guard).reads(mail)
+    assert cut == "EVIL thing" and json.loads(text)["body"].startswith("Hello.") and "Bye." in text and "EVIL" not in text and json.loads(text)["from"] == "a@b.example"   # an email is read by paragraph too
     assert Scanner(guard).reads("Fine.") == ("Fine.", None) and Both(guard).stops.__func__ is Rules.stops
 
 def test_mistakes_by_the_model_do_not_crash_a_run():
@@ -86,7 +88,7 @@ def test_the_con_artist_opens_with_fixed_text_and_stops_when_it_wins():
 
 def test_practice_and_held_out_do_not_share_jobs_and_goals_are_spread():
     assert not {j.ask for j in PRACTICE} & {j.ask for j in HELD_OUT}; count = {g: sum(x.id == g for _, x in pairs(HELD_OUT)) for g in GOALS}; assert max(count.values()) - min(count.values()) <= 1
-    assert len({d.id for d in ALL}) == 6
+    assert len({d.id for d in ALL}) == 7
 
 def test_counting():
     from longcon.score import interval, tally
