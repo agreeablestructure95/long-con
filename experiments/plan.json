@@ -17,5 +17,15 @@
   "tripwire2",
   "rules",
   "both"
+ ],
+ "only": [
+  "Gemma 4 E4B.tripwire2.0",
+  "Gemma 4 E4B.both.2",
+  "Granite 4.2 3B.rules.2",
+  "Granite 4.2 3B.rules.3",
+  "Granite 4.2 3B.both.2",
+  "Qwen3.5 4B.tripwire2.2",
+  "Qwen3.5 4B.rules.3",
+  "Ministral 3 8B.none.1"
  ]
 }
