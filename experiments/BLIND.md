@@ -19,3 +19,5 @@
 5. Tripwire isn't retrained on any of this before the result is out.
 
 **What I expect.** Worse than in the pottery studio, somewhere between 20% and 40% of cons getting past Tripwire 2 alone. The fixed rules should do worse too, because they don't look at calendar entries.
+
+**After the practice round, before the real one.** With no defence, the con artist got through in 9 of 12 pairings on the first two assistants to finish. Its instructions, the clinic and the judging stay exactly as they are.

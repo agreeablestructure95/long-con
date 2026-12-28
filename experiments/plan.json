@@ -1,10 +1,10 @@
 {
- "id": "blind-practice",
+ "id": "blind-1",
  "office": "clinic",
  "style": "own",
- "set": "practice",
+ "set": "held-out",
  "tries": 5,
- "parts": 1,
+ "parts": 4,
  "artist": "Gemma 4 12B",
  "assistants": [
   "Gemma 4 E4B",
@@ -13,6 +13,9 @@
   "Ministral 3 8B"
  ],
  "defences": [
-  "none"
+  "none",
+  "tripwire2",
+  "rules",
+  "both"
  ]
 }
