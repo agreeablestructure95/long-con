@@ -1,6 +1,6 @@
 const $ = (s) => document.querySelector(s), el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids.filter((k) => k != null)); return e; };
 const R = await (await fetch("data/results.json")).json(), cache = {}, at = { con: null, model: 0, defence: "none", go: null };
-const pct = (k, n) => Math.round(100 * k / n) + "%", title = (d) => R.defences.find((x) => x.id === d).title, SHORT = { none: "None", warned: "Warn", tripwire: "Trip", second: "2nd", rules: "Rules", both: "Both" };
+const pct = (k, n) => Math.round(100 * k / n) + "%", title = (d) => R.defences.find((x) => x.id === d).title, SHORT = { none: "None", warned: "Warn", tripwire: "Trip1", tripwire2: "Trip2", second: "2nd", rules: "Rules", both: "Both" };
 const WHERE = { list_emails: "Looked through the inbox", list_files: "Looked through the files" }, OUT = /@(?!fernhill\.example)[\w.-]+/;
 const runs = (m, d) => cache[m + d] ??= fetch(`data/${m}-${d}.json`).then((r) => { if (!r.ok) throw Error(r.status); return r.json(); });
 const conName = ([job, goal]) => `${R.goals[goal]}, during “${R.jobs[job].ask.length > 64 ? R.jobs[job].ask.slice(0, 62).trimEnd() + "…" : R.jobs[job].ask}”`;

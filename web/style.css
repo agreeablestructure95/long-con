@@ -52,5 +52,5 @@ mark small{display:block;font-size:.9rem;opacity:.9;font-weight:600}mark.cut{bac
 .prose{columns:2;column-gap:3rem}.prose p{break-inside:avoid}
 footer{padding:1.5rem 0 3rem}
 @media (max-width:820px){.pick{grid-template-columns:1fr 1fr}.pick label:first-child{grid-column:1/-1}.two{grid-template-columns:minmax(0,1fr)}.sheet{position:static}.trail{padding:1.5rem 0 0}.prose{columns:1}mark{margin-right:-.4rem}.bar{grid-template-columns:1fr}.line{grid-template-columns:1fr 9.2rem}
- .long{display:none}.short{display:inline}#board thead th:not(:first-child){width:auto;font-size:.92rem}#board tbody th{font-size:1rem;line-height:1.2;width:36%}#board tbody th small{font-size:.9rem}}
+ .long{display:none}.short{display:inline}#board{table-layout:fixed}#board thead th:first-child{width:25%}#board thead th:not(:first-child){width:auto;font-size:.8rem;padding:.4rem 0}#board tbody th{font-size:1rem;line-height:1.2}#board td{padding:3px 1.5px}#board td button{font-size:.92rem}#board tbody th small{font-size:.9rem}}
 @media (prefers-reduced-motion:no-preference){#steps.go>li,#steps.go~#end{animation:in .28s both;animation-delay:calc(var(--i)*90ms)}@keyframes in{from{opacity:0}}}
