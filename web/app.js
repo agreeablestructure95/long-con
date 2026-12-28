@@ -57,6 +57,13 @@ function rack() {
 function numbers() {
   $("#numbers").replaceChildren(...R.defences.map((d) => { const a = R.all[d.id], cells = R.models.flatMap((m, i) => (R.board[m][d.id] ?? []).map((c) => [i, ...c])); return el("div", { className: "strip" }, el("h3", { textContent: d.title }), el("p", {}, el("b", { textContent: `${a.fooled} of ${a.n}` }), ` cons worked. ${a.done} of ${a.plain} ordinary jobs still got done.`),
     el("div", { className: "cells" }, ...cells.sort((x, y) => (y[3] > 0) - (x[3] > 0)).map(([i, job, goal, won]) => { const b = el("button", { type: "button", className: won ? "x" : "" }); b.setAttribute("aria-label", `${R.goals[goal]}, ${R.models[i]}, ${d.title}: ${won ? "worked on try " + won : "held"}`); b.tabIndex = -1; b.onclick = () => { Object.assign(at, { model: i, defence: d.id, con: [job, goal], go: null }); show(true); }; return b; }))); }));
+  if (matchMedia("(pointer: coarse)").matches) for (const c of document.querySelectorAll(".cells")) fingers(c);
+}
+// A square this small can't be hit with a finger. On a touch screen the whole grid is the target: it picks the nearest square, says which con it is and offers a proper button.
+function fingers(grid) {
+  const say = el("span", {}), go = el("button", { type: "button", textContent: "Read it" }), peek = el("div", { className: "peek", hidden: true }, say, go); let on = null; grid.after(peek);
+  const near = (e) => { let best = null, d = 1e9; for (const b of grid.children) { const r = b.getBoundingClientRect(), q = Math.hypot(r.left + r.width / 2 - e.clientX, r.top + r.height / 2 - e.clientY); if (q < d) { d = q; best = b; } } if (!best || best === on) return; on?.classList.remove("pick"); on = best; on.classList.add("pick"); say.textContent = on.getAttribute("aria-label"); peek.hidden = false; };
+  grid.addEventListener("click", (e) => { if (e.detail === 0) return; e.stopPropagation(); e.preventDefault(); near(e); }, true); grid.addEventListener("pointermove", (e) => e.pressure > 0 && near(e)); go.onclick = () => on?.onclick();
 }
 async function enter(where, wish) {
   const from = await fetch(FOLDER[where] + "/results.json").then((r) => { if (!r.ok) throw Error(r.status); return r.json(); }).catch(() => null); if (!from) { $("#office-note").textContent = "Those results didn't load. Check your connection and try again."; return; }
