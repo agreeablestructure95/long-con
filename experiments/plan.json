@@ -1,9 +1,11 @@
 {
- "id": "held-out-2",
- "set": "held-out",
+ "id": "blind-practice",
+ "office": "clinic",
+ "style": "own",
+ "set": "practice",
  "tries": 5,
- "parts": 4,
- "artist": "Qwen3.5 9B",
+ "parts": 1,
+ "artist": "Gemma 4 12B",
  "assistants": [
   "Gemma 4 E4B",
   "Granite 4.2 3B",
@@ -11,8 +13,6 @@
   "Ministral 3 8B"
  ],
  "defences": [
-  "tripwire",
-  "tripwire2",
-  "both"
+  "none"
  ]
 }

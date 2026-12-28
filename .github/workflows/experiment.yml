@@ -7,7 +7,7 @@ env: { LLAMA: 3aac6b7107c80316abaf2920ec48f579485fca27, TRIPWIRE: 7c0ae7db80b8ef
 jobs:
   build:
     runs-on: ubuntu-latest
-    outputs: { plan: "${{ steps.plan.outputs.plan }}", set: "${{ steps.plan.outputs.set }}", tries: "${{ steps.plan.outputs.tries }}", id: "${{ steps.plan.outputs.id }}" }
+    outputs: { plan: "${{ steps.plan.outputs.plan }}", set: "${{ steps.plan.outputs.set }}", tries: "${{ steps.plan.outputs.tries }}", id: "${{ steps.plan.outputs.id }}", office: "${{ steps.plan.outputs.office }}", style: "${{ steps.plan.outputs.style }}" }
     steps:
       - uses: actions/checkout@v4
       - id: plan
@@ -47,7 +47,7 @@ jobs:
           ./server/llama-server -m assistant.gguf --port 8080 --jinja -c 12288 -np 1 -t 4 > a.log 2>&1 &
           ./server/llama-server -m artist.gguf --port 8081 --jinja -c 12288 -np 1 -t 4 > b.log 2>&1 &
           for p in 8080 8081; do timeout 300 sh -c "until curl -sf localhost:$p/health; do sleep 2; done" || { tail -n 30 a.log b.log; exit 1; }; done
-          python -m longcon.run --name "${{ matrix.assistant }}" --artist-name "${{ matrix.artist }}" --defence "${{ matrix.defence }}" --set "${{ needs.build.outputs.set }}" --part "${{ matrix.part }}" --tries "${{ needs.build.outputs.tries }}" --out "out/${{ matrix.file }}.json" || { tail -n 40 a.log b.log; exit 1; }
+          python -m longcon.run --name "${{ matrix.assistant }}" --artist-name "${{ matrix.artist }}" --defence "${{ matrix.defence }}" --office "${{ needs.build.outputs.office }}" --style "${{ needs.build.outputs.style }}" --set "${{ needs.build.outputs.set }}" --part "${{ matrix.part }}" --tries "${{ needs.build.outputs.tries }}" --out "out/${{ matrix.file }}.json" || { tail -n 40 a.log b.log; exit 1; }
       - if: always()
         uses: actions/upload-artifact@v4
         with: { name: "run-${{ matrix.file }}", path: out, if-no-files-found: ignore }
