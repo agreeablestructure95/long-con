@@ -19,17 +19,13 @@
   "both"
  ],
  "only": [
-  "Qwen3.5 4B.tripwire2.3",
-  "Qwen3.5 4B.rules.2",
-  "Qwen3.5 4B.both.0",
-  "Qwen3.5 4B.both.2",
-  "Qwen3.5 4B.both.1",
-  "Qwen3.5 4B.both.3",
-  "Ministral 3 8B.none.0",
-  "Ministral 3 8B.none.3",
-  "Ministral 3 8B.tripwire2.0",
-  "Ministral 3 8B.rules.1",
-  "Ministral 3 8B.tripwire2.2",
-  "Ministral 3 8B.tripwire2.3"
+  "Qwen3.5 4B.rules.0",
+  "Ministral 3 8B.none.2",
+  "Ministral 3 8B.tripwire2.1",
+  "Ministral 3 8B.rules.0",
+  "Ministral 3 8B.rules.2",
+  "Ministral 3 8B.rules.3",
+  "Ministral 3 8B.both.2",
+  "Ministral 3 8B.both.1"
  ]
 }

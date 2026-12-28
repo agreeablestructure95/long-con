@@ -25,3 +25,5 @@
 **During the run.** Eight slices were cut off when their machines ran out of memory: the model servers kept up to 8 GB of old prompts each. The repeats run with that store switched off (`--cache-ram 0`), which changes memory use and nothing about the models, the seeds or the prompts. No finished slice is run again.
 
 Twelve more slices of the first run were cut off the same way and are repeated the same way.
+
+Later the same day, 8 more were cut off the same way and are repeated the same way.
