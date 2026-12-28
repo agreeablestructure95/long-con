@@ -27,3 +27,5 @@
 Twelve more slices of the first run were cut off the same way and are repeated the same way.
 
 Later the same day, 8 more were cut off the same way and are repeated the same way.
+
+The last 2 slices of the first run ended the same way and are repeated the same way.
