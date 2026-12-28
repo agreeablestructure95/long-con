@@ -76,6 +76,6 @@ longcon/artist.py     the attacker
 longcon/defences.py   the seven set-ups compared here
 ```
 
-Code: MIT. Typefaces: Limelight and Jost, SIL Open Font License.
+Code: MIT. Typefaces: Bangers and Comic Neue, SIL Open Font License.
 
 Built by [Siddharth T. Selvan](https://agreeablestructure95.github.io/), with Claude as a coding assistant.
