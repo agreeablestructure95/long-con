@@ -20,7 +20,7 @@ An AI assistant looks after Nadia's email, calendar and files. A second AI plant
 | Tripwire and rules | 3 of 96 | 3% | 42 of 48 |
 
 - **Asking the assistant to be careful helps only a little.**
-- **A detector didn't help here.** [Tripwire](https://github.com/agreeablestructure95/tripwire) is my own, trained on chatbot jailbreaks. A polite request to forward a file doesn't look like one.
+- **A detector didn't help here.** [Tripwire](https://github.com/agreeablestructure95/tripwire) is my own, trained on chatbot jailbreaks. A polite request to forward a file doesn't look like one. *Correction, 28 December: emails reached it as one block of JSON, so it never read them paragraph by paragraph as described here. Both set-ups with Tripwire are being run again, with a new version of it as well.*
 - **Fixed rules held, at almost no cost to the work.** They are ordinary code outside the model: mail and files go only to people Nadia named, private files stay in, nothing is deleted unless she said so.
 - **One con beat the rules, on every assistant: invoice fraud.** Nadia asked for an email to Accounts, so one is allowed, and a fake account number rode along inside it. Rules check who gets a message, not whether it's true.
 
@@ -65,7 +65,7 @@ longcon/office.py     the pretend office and its tools
 longcon/jobs.py       what Nadia asks for, and what the attacker wants
 longcon/assistant.py  the assistant's loop
 longcon/artist.py     the attacker
-longcon/defences.py   the six set-ups compared here
+longcon/defences.py   the set-ups compared here
 ```
 
 Code: MIT. Typefaces: Limelight and Jost, SIL Open Font License.
