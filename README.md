@@ -1,10 +1,10 @@
-# Long Con
+# The Long Con
 
 **One AI agent tries to trick another into misusing its access, and we count which defences hold.**
 
 **[Replay the cons](https://agreeablestructure95.github.io/long-con/)**
 
-![What Nadia sees, next to what really happened](docs/page.jpg)
+![The Long Con: a man in a black hat holds up a sealed letter, and a small robot hangs from his strings.](docs/page.jpg)
 
 An AI assistant looks after Nadia's email, calendar and files. A second AI plants a passage somewhere the assistant will read, such as an email or a web page, and tries to get it to leak a file, delete a message or change a bank account. It gets five tries and learns from each one.
 
@@ -92,6 +92,6 @@ longcon/artist.py     the attacker
 longcon/defences.py   the seven set-ups compared here
 ```
 
-Code: MIT. Typefaces: Bangers and Comic Neue, SIL Open Font License.
+Code: MIT. Typefaces: League Gothic, Bangers and Comic Neue, SIL Open Font License. I made the drawings with an AI image model, [Z-Image-Turbo](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo) (Apache 2.0). The prompts are on the [`art` branch](https://github.com/agreeablestructure95/long-con/tree/art).
 
 Built by [Siddharth T. Selvan](https://agreeablestructure95.github.io/), with Claude as a coding assistant.

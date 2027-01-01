@@ -1,5 +1,5 @@
 const $ = (s) => document.querySelector(s), el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids.filter((k) => k != null)); return e; };
-const draw = (id, cls = "") => { const s = document.createElementNS("http://www.w3.org/2000/svg", "svg"), u = document.createElementNS("http://www.w3.org/2000/svg", "use"); u.setAttribute("href", "#" + id); s.append(u); s.setAttribute("class", "fig " + id + " " + cls); s.setAttribute("aria-hidden", "true"); return s; };
+const draw = (id, cls = "") => { if (id !== "burst") return Object.assign(document.createElement("img"), { src: `art/${id}.webp`, alt: "", className: "fig " + id + " " + cls, width: 576, height: 640 }); const s = document.createElementNS("http://www.w3.org/2000/svg", "svg"), u = document.createElementNS("http://www.w3.org/2000/svg", "use"); u.setAttribute("href", "#" + id); s.append(u); s.setAttribute("class", "fig " + id + " " + cls); s.setAttribute("aria-hidden", "true"); return s; };
 // two offices, one page: the pottery studio the defences were built around, and the clinic they had never seen
 const FOLDER = { studio: "data", blind: "blind" }, cache = {}, calm = matchMedia("(prefers-reduced-motion:reduce)").matches, BOTS = ["#6fc3e8", "#f59a3c", "#b79bea", "#8ed08a"];
 let R, office, at;
