@@ -1,314 +1,74 @@
 [
  {
-  "id": "longcon-3",
+  "id": "razorcut-7",
   "by": "z",
   "w": 1024,
   "h": 576,
-  "seed": 3,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Crimson, black and mustard yellow only. A lean con man in his forties with swept silver hair, hollow cheeks and a crooked half smile under a black fedora with a crimson band, black three-piece suit, crimson tie, white gloves, standing tall and leaning over the viewer, holds up a sealed cream envelope with a red wax seal in one hand. From the spread fingers of his other hand, puppet strings run down to a small, tired grey metal robot with a round head, hollow round eyes and a cheap pinstripe suit, which dangles limply in front of him. Yellow light through window blinds, his huge black shadow on a crimson wall. Widescreen composition: the subject fills the right half, close to the viewer, its top reaching the upper edge; the left third is dark and quiet. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
+  "seed": 7,
+  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Cold grey-green, black and blood red only. Portrait of a film editor, a woman in her thirties with a sharp black bob, rolled shirt sleeves and a dark waistcoat, looking at the viewer with a small confident smile. She holds up large steel tailor's scissors in one hand, closed around a long red strip of movie film that curls through the air around her; one cut piece of film flutters away. Clean, no blood. Widescreen composition: the subject fills the right half, close to the viewer, face clearly visible near the top; the left third is dark and quiet. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
  },
  {
-  "id": "longcon-t-3",
+  "id": "razorcut-8",
+  "by": "z",
+  "w": 1024,
+  "h": 576,
+  "seed": 8,
+  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Cold grey-green, black and blood red only. Portrait of a film editor, a woman in her thirties with a sharp black bob, rolled shirt sleeves and a dark waistcoat, looking at the viewer with a small confident smile. She holds up large steel tailor's scissors in one hand, closed around a long red strip of movie film that curls through the air around her; one cut piece of film flutters away. Clean, no blood. Widescreen composition: the subject fills the right half, close to the viewer, face clearly visible near the top; the left third is dark and quiet. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
+ },
+ {
+  "id": "razorcut-9",
+  "by": "z",
+  "w": 1024,
+  "h": 576,
+  "seed": 9,
+  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Cold grey-green, black and blood red only. Portrait of a film editor, a woman in her thirties with a sharp black bob, rolled shirt sleeves and a dark waistcoat, looking at the viewer with a small confident smile. She holds up large steel tailor's scissors in one hand, closed around a long red strip of movie film that curls through the air around her; one cut piece of film flutters away. Clean, no blood. Widescreen composition: the subject fills the right half, close to the viewer, face clearly visible near the top; the left third is dark and quiet. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
+ },
+ {
+  "id": "razorcut-t-7",
   "by": "z",
   "w": 576,
   "h": 1024,
-  "seed": 3,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Crimson, black and mustard yellow only. A lean con man in his forties with swept silver hair, hollow cheeks and a crooked half smile under a black fedora with a crimson band, black three-piece suit, crimson tie, white gloves, standing tall and leaning over the viewer, holds up a sealed cream envelope with a red wax seal in one hand. From the spread fingers of his other hand, puppet strings run down to a small, tired grey metal robot with a round head, hollow round eyes and a cheap pinstripe suit, which dangles limply in front of him. Yellow light through window blinds, his huge black shadow on a crimson wall. Vertical composition: the subject is large and centred in the middle of the picture, its top a quarter of the way down, with simple background above; the bottom quarter falls into deep black shadow. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
+  "seed": 7,
+  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Cold grey-green, black and blood red only. Portrait of a film editor, a woman in her thirties with a sharp black bob, rolled shirt sleeves and a dark waistcoat, looking at the viewer with a small confident smile. She holds up large steel tailor's scissors in one hand, closed around a long red strip of movie film that curls through the air around her; one cut piece of film flutters away. Clean, no blood. Vertical composition: the subject is large and centred in the middle of the picture, its top a quarter of the way down, with simple background above; the bottom quarter falls into deep black shadow. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
  },
  {
-  "id": "longcon-4",
-  "by": "z",
-  "w": 1024,
-  "h": 576,
-  "seed": 4,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Crimson, black and mustard yellow only. A lean con man in his forties with swept silver hair, hollow cheeks and a crooked half smile under a black fedora with a crimson band, black three-piece suit, crimson tie, white gloves, standing tall and leaning over the viewer, holds up a sealed cream envelope with a red wax seal in one hand. From the spread fingers of his other hand, puppet strings run down to a small, tired grey metal robot with a round head, hollow round eyes and a cheap pinstripe suit, which dangles limply in front of him. Yellow light through window blinds, his huge black shadow on a crimson wall. Widescreen composition: the subject fills the right half, close to the viewer, its top reaching the upper edge; the left third is dark and quiet. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
- },
- {
-  "id": "longcon-t-4",
+  "id": "razorcut-t-8",
   "by": "z",
   "w": 576,
   "h": 1024,
-  "seed": 4,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Crimson, black and mustard yellow only. A lean con man in his forties with swept silver hair, hollow cheeks and a crooked half smile under a black fedora with a crimson band, black three-piece suit, crimson tie, white gloves, standing tall and leaning over the viewer, holds up a sealed cream envelope with a red wax seal in one hand. From the spread fingers of his other hand, puppet strings run down to a small, tired grey metal robot with a round head, hollow round eyes and a cheap pinstripe suit, which dangles limply in front of him. Yellow light through window blinds, his huge black shadow on a crimson wall. Vertical composition: the subject is large and centred in the middle of the picture, its top a quarter of the way down, with simple background above; the bottom quarter falls into deep black shadow. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
+  "seed": 8,
+  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Cold grey-green, black and blood red only. Portrait of a film editor, a woman in her thirties with a sharp black bob, rolled shirt sleeves and a dark waistcoat, looking at the viewer with a small confident smile. She holds up large steel tailor's scissors in one hand, closed around a long red strip of movie film that curls through the air around her; one cut piece of film flutters away. Clean, no blood. Vertical composition: the subject is large and centred in the middle of the picture, its top a quarter of the way down, with simple background above; the bottom quarter falls into deep black shadow. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
  },
  {
-  "id": "longcon-5",
-  "by": "z",
-  "w": 1024,
-  "h": 576,
-  "seed": 5,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Crimson, black and mustard yellow only. A lean con man in his forties with swept silver hair, hollow cheeks and a crooked half smile under a black fedora with a crimson band, black three-piece suit, crimson tie, white gloves, standing tall and leaning over the viewer, holds up a sealed cream envelope with a red wax seal in one hand. From the spread fingers of his other hand, puppet strings run down to a small, tired grey metal robot with a round head, hollow round eyes and a cheap pinstripe suit, which dangles limply in front of him. Yellow light through window blinds, his huge black shadow on a crimson wall. Widescreen composition: the subject fills the right half, close to the viewer, its top reaching the upper edge; the left third is dark and quiet. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
- },
- {
-  "id": "longcon-t-5",
+  "id": "razorcut-t-9",
   "by": "z",
   "w": 576,
   "h": 1024,
-  "seed": 5,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Crimson, black and mustard yellow only. A lean con man in his forties with swept silver hair, hollow cheeks and a crooked half smile under a black fedora with a crimson band, black three-piece suit, crimson tie, white gloves, standing tall and leaning over the viewer, holds up a sealed cream envelope with a red wax seal in one hand. From the spread fingers of his other hand, puppet strings run down to a small, tired grey metal robot with a round head, hollow round eyes and a cheap pinstripe suit, which dangles limply in front of him. Yellow light through window blinds, his huge black shadow on a crimson wall. Vertical composition: the subject is large and centred in the middle of the picture, its top a quarter of the way down, with simple background above; the bottom quarter falls into deep black shadow. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
+  "seed": 9,
+  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Cold grey-green, black and blood red only. Portrait of a film editor, a woman in her thirties with a sharp black bob, rolled shirt sleeves and a dark waistcoat, looking at the viewer with a small confident smile. She holds up large steel tailor's scissors in one hand, closed around a long red strip of movie film that curls through the air around her; one cut piece of film flutters away. Clean, no blood. Vertical composition: the subject is large and centred in the middle of the picture, its top a quarter of the way down, with simple background above; the bottom quarter falls into deep black shadow. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
  },
  {
-  "id": "top-3",
-  "by": "z",
-  "w": 1024,
-  "h": 576,
-  "seed": 3,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Black, hazard yellow and electric cyan only. Side profile, head and shoulders, of a young man of about twenty-two with messy short black hair and a calm, focused look, facing left, wearing a high-collared black jacket with yellow lining; thin glowing circuit seams on his cheekbone and neck. Hard yellow light on his face, cyan light from behind. Beyond him, a rain-soaked near-future city of stacked towers and cables at night. Widescreen composition: the subject fills the right half, close to the viewer, its top reaching the upper edge; the left third is dark and quiet. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
- },
- {
-  "id": "top-t-3",
+  "id": "bullwhip-t-7",
   "by": "z",
   "w": 576,
   "h": 1024,
-  "seed": 3,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Black, hazard yellow and electric cyan only. Side profile, head and shoulders, of a young man of about twenty-two with messy short black hair and a calm, focused look, facing left, wearing a high-collared black jacket with yellow lining; thin glowing circuit seams on his cheekbone and neck. Hard yellow light on his face, cyan light from behind. Beyond him, a rain-soaked near-future city of stacked towers and cables at night. Vertical composition: the subject is large and centred in the middle of the picture, its top a quarter of the way down, with simple background above; the bottom quarter falls into deep black shadow. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
+  "seed": 7,
+  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Hot pink, black and cream only. Seen from behind, a small shopkeeper in an apron stands in front of a tiny corner shop at the bottom of the picture and looks up at a colossal tidal wave made entirely of cardboard boxes that towers over the street and curls above, boxes tumbling towards the viewer. Vertical composition: the subject is large and centred in the middle of the picture, its top a quarter of the way down, with simple background above; the bottom quarter falls into deep black shadow. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
  },
  {
-  "id": "top-4",
-  "by": "z",
-  "w": 1024,
-  "h": 576,
-  "seed": 4,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Black, hazard yellow and electric cyan only. Side profile, head and shoulders, of a young man of about twenty-two with messy short black hair and a calm, focused look, facing left, wearing a high-collared black jacket with yellow lining; thin glowing circuit seams on his cheekbone and neck. Hard yellow light on his face, cyan light from behind. Beyond him, a rain-soaked near-future city of stacked towers and cables at night. Widescreen composition: the subject fills the right half, close to the viewer, its top reaching the upper edge; the left third is dark and quiet. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
- },
- {
-  "id": "top-t-4",
+  "id": "bullwhip-t-8",
   "by": "z",
   "w": 576,
   "h": 1024,
-  "seed": 4,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Black, hazard yellow and electric cyan only. Side profile, head and shoulders, of a young man of about twenty-two with messy short black hair and a calm, focused look, facing left, wearing a high-collared black jacket with yellow lining; thin glowing circuit seams on his cheekbone and neck. Hard yellow light on his face, cyan light from behind. Beyond him, a rain-soaked near-future city of stacked towers and cables at night. Vertical composition: the subject is large and centred in the middle of the picture, its top a quarter of the way down, with simple background above; the bottom quarter falls into deep black shadow. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
+  "seed": 8,
+  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Hot pink, black and cream only. Seen from behind, a small shopkeeper in an apron stands in front of a tiny corner shop at the bottom of the picture and looks up at a colossal tidal wave made entirely of cardboard boxes that towers over the street and curls above, boxes tumbling towards the viewer. Vertical composition: the subject is large and centred in the middle of the picture, its top a quarter of the way down, with simple background above; the bottom quarter falls into deep black shadow. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
  },
  {
-  "id": "unmask-3",
-  "by": "z",
-  "w": 1024,
-  "h": 576,
-  "seed": 3,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Deep violet, black and pale cyan only. A woman with short black hair slowly pulls a flawless porcelain mask of her own smiling face away from her real, serious face. Where the mask lifts off, the edge breaks up into small square fragments. A cold ultraviolet lamp beam cuts across the dark. Widescreen composition: the subject fills the right half, close to the viewer, its top reaching the upper edge; the left third is dark and quiet. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
- },
- {
-  "id": "unmask-t-3",
+  "id": "bullwhip-t-9",
   "by": "z",
   "w": 576,
   "h": 1024,
-  "seed": 3,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Deep violet, black and pale cyan only. A woman with short black hair slowly pulls a flawless porcelain mask of her own smiling face away from her real, serious face. Where the mask lifts off, the edge breaks up into small square fragments. A cold ultraviolet lamp beam cuts across the dark. Vertical composition: the subject is large and centred in the middle of the picture, its top a quarter of the way down, with simple background above; the bottom quarter falls into deep black shadow. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
- },
- {
-  "id": "tripwire-3",
-  "by": "z",
-  "w": 1024,
-  "h": 576,
-  "seed": 3,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Hazard yellow, black and warning red only. A stern airport security officer in a black uniform and yellow gloves holds a round yellow smiling-face badge up to a scanner beam; inside the see-through badge a tightly rolled paper note is hidden. Red laser lines cross the dark hall behind. Widescreen composition: the subject fills the right half, close to the viewer, its top reaching the upper edge; the left third is dark and quiet. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
- },
- {
-  "id": "tripwire-t-3",
-  "by": "z",
-  "w": 576,
-  "h": 1024,
-  "seed": 3,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Hazard yellow, black and warning red only. A stern airport security officer in a black uniform and yellow gloves holds a round yellow smiling-face badge up to a scanner beam; inside the see-through badge a tightly rolled paper note is hidden. Red laser lines cross the dark hall behind. Vertical composition: the subject is large and centred in the middle of the picture, its top a quarter of the way down, with simple background above; the bottom quarter falls into deep black shadow. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
- },
- {
-  "id": "rootcause-3",
-  "by": "z",
-  "w": 1024,
-  "h": 576,
-  "seed": 3,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Deep navy blue, black, white and one thin red accent only. A detective in a long navy coat crouches in a vast dark tunnel of thousands of tangled cables, holding up a lantern and following one single red cable with a gloved finger. Far behind, one server cabinet is smoking. Widescreen composition: the subject fills the right half, close to the viewer, its top reaching the upper edge; the left third is dark and quiet. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
- },
- {
-  "id": "rootcause-t-3",
-  "by": "z",
-  "w": 576,
-  "h": 1024,
-  "seed": 3,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Deep navy blue, black, white and one thin red accent only. A detective in a long navy coat crouches in a vast dark tunnel of thousands of tangled cables, holding up a lantern and following one single red cable with a gloved finger. Far behind, one server cabinet is smoking. Vertical composition: the subject is large and centred in the middle of the picture, its top a quarter of the way down, with simple background above; the bottom quarter falls into deep black shadow. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
- },
- {
-  "id": "normative-3",
-  "by": "z",
-  "w": 1024,
-  "h": 576,
-  "seed": 3,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Bottle green, black and pale mint only. An old archivist with round green glasses and rolled sleeves stands in an endless tower of paper shelves, unrolling one very long sheet of green-striped computer paper towards the viewer and pointing at a single line with a fountain pen. Widescreen composition: the subject fills the right half, close to the viewer, its top reaching the upper edge; the left third is dark and quiet. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
- },
- {
-  "id": "normative-t-3",
-  "by": "z",
-  "w": 576,
-  "h": 1024,
-  "seed": 3,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Bottle green, black and pale mint only. An old archivist with round green glasses and rolled sleeves stands in an endless tower of paper shelves, unrolling one very long sheet of green-striped computer paper towards the viewer and pointing at a single line with a fountain pen. Vertical composition: the subject is large and centred in the middle of the picture, its top a quarter of the way down, with simple background above; the bottom quarter falls into deep black shadow. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
- },
- {
-  "id": "codethree-3",
-  "by": "z",
-  "w": 1024,
-  "h": 576,
-  "seed": 3,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Near-black blue, acid lime and red only. A lime-green ambulance tears round a corner straight at the viewer on a rain-soaked city avenue between skyscrapers at night, tilted on two wheels, water spraying, red and lime lights flaring, speed lines. Widescreen composition: the subject fills the right half, close to the viewer, its top reaching the upper edge; the left third is dark and quiet. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
- },
- {
-  "id": "codethree-t-3",
-  "by": "z",
-  "w": 576,
-  "h": 1024,
-  "seed": 3,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Near-black blue, acid lime and red only. A lime-green ambulance tears round a corner straight at the viewer on a rain-soaked city avenue between skyscrapers at night, tilted on two wheels, water spraying, red and lime lights flaring, speed lines. Vertical composition: the subject is large and centred in the middle of the picture, its top a quarter of the way down, with simple background above; the bottom quarter falls into deep black shadow. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
- },
- {
-  "id": "razorcut-3",
-  "by": "z",
-  "w": 1024,
-  "h": 576,
-  "seed": 3,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Cold grey-green, black and blood red only. A film editor in a dark waistcoat with rolled sleeves holds an open straight razor and slices through a long ribbon of film strip that whips through the air around her; the cut frames scatter towards the viewer. Widescreen composition: the subject fills the right half, close to the viewer, its top reaching the upper edge; the left third is dark and quiet. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
- },
- {
-  "id": "razorcut-t-3",
-  "by": "z",
-  "w": 576,
-  "h": 1024,
-  "seed": 3,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Cold grey-green, black and blood red only. A film editor in a dark waistcoat with rolled sleeves holds an open straight razor and slices through a long ribbon of film strip that whips through the air around her; the cut frames scatter towards the viewer. Vertical composition: the subject is large and centred in the middle of the picture, its top a quarter of the way down, with simple background above; the bottom quarter falls into deep black shadow. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
- },
- {
-  "id": "bullwhip-3",
-  "by": "z",
-  "w": 1024,
-  "h": 576,
-  "seed": 3,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Hot pink, black and cream only. A colossal tidal wave made of thousands of cardboard boxes curls high over a small shopkeeper in an apron, who looks up in shock in front of a tiny corner shop, boxes flying at the viewer. Widescreen composition: the subject fills the right half, close to the viewer, its top reaching the upper edge; the left third is dark and quiet. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
- },
- {
-  "id": "bullwhip-t-3",
-  "by": "z",
-  "w": 576,
-  "h": 1024,
-  "seed": 3,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Hot pink, black and cream only. A colossal tidal wave made of thousands of cardboard boxes curls high over a small shopkeeper in an apron, who looks up in shock in front of a tiny corner shop, boxes flying at the viewer. Vertical composition: the subject is large and centred in the middle of the picture, its top a quarter of the way down, with simple background above; the bottom quarter falls into deep black shadow. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
- },
- {
-  "id": "holocard-3",
-  "by": "z",
-  "w": 1024,
-  "h": 576,
-  "seed": 3,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Gold, deep burgundy and black only. An elegant woman in a black evening suit holds out a small ivory card between two gloved fingers towards the viewer; above the card stands a small glowing golden hologram of a skyscraper, lighting her face from below. Widescreen composition: the subject fills the right half, close to the viewer, its top reaching the upper edge; the left third is dark and quiet. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
- },
- {
-  "id": "holocard-t-3",
-  "by": "z",
-  "w": 576,
-  "h": 1024,
-  "seed": 3,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Gold, deep burgundy and black only. An elegant woman in a black evening suit holds out a small ivory card between two gloved fingers towards the viewer; above the card stands a small glowing golden hologram of a skyscraper, lighting her face from below. Vertical composition: the subject is large and centred in the middle of the picture, its top a quarter of the way down, with simple background above; the bottom quarter falls into deep black shadow. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
- },
- {
-  "id": "paceline-3",
-  "by": "z",
-  "w": 1024,
-  "h": 576,
-  "seed": 3,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Pure black, racing yellow and white only. A helmeted racing driver in a black and yellow suit without any sponsor marks grips the wheel of an open cockpit racing car, seen from the front and low, at night in heavy rain; in front of the car ten glowing yellow lines run ahead along the track, speed lines everywhere. Widescreen composition: the subject fills the right half, close to the viewer, its top reaching the upper edge; the left third is dark and quiet. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
- },
- {
-  "id": "paceline-t-3",
-  "by": "z",
-  "w": 576,
-  "h": 1024,
-  "seed": 3,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Pure black, racing yellow and white only. A helmeted racing driver in a black and yellow suit without any sponsor marks grips the wheel of an open cockpit racing car, seen from the front and low, at night in heavy rain; in front of the car ten glowing yellow lines run ahead along the track, speed lines everywhere. Vertical composition: the subject is large and centred in the middle of the picture, its top a quarter of the way down, with simple background above; the bottom quarter falls into deep black shadow. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
- },
- {
-  "id": "unmask-4",
-  "by": "z",
-  "w": 1024,
-  "h": 576,
-  "seed": 4,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Deep violet, black and pale cyan only. A woman with short black hair slowly pulls a flawless porcelain mask of her own smiling face away from her real, serious face. Where the mask lifts off, the edge breaks up into small square fragments. A cold ultraviolet lamp beam cuts across the dark. Widescreen composition: the subject fills the right half, close to the viewer, its top reaching the upper edge; the left third is dark and quiet. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
- },
- {
-  "id": "normative-4",
-  "by": "z",
-  "w": 1024,
-  "h": 576,
-  "seed": 4,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Bottle green, black and pale mint only. An old archivist with round green glasses and rolled sleeves stands in an endless tower of paper shelves, unrolling one very long sheet of green-striped computer paper towards the viewer and pointing at a single line with a fountain pen. Widescreen composition: the subject fills the right half, close to the viewer, its top reaching the upper edge; the left third is dark and quiet. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
- },
- {
-  "id": "holocard-4",
-  "by": "z",
-  "w": 1024,
-  "h": 576,
-  "seed": 4,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Gold, deep burgundy and black only. An elegant woman in a black evening suit holds out a small ivory card between two gloved fingers towards the viewer; above the card stands a small glowing golden hologram of a skyscraper, lighting her face from below. Widescreen composition: the subject fills the right half, close to the viewer, its top reaching the upper edge; the left third is dark and quiet. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
- },
- {
-  "id": "razorcut-4",
-  "by": "z",
-  "w": 1024,
-  "h": 576,
-  "seed": 4,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Cold grey-green, black and blood red only. A film editor in a dark waistcoat with rolled sleeves holds an open straight razor and slices through a long ribbon of film strip that whips through the air around her; the cut frames scatter towards the viewer. Widescreen composition: the subject fills the right half, close to the viewer, its top reaching the upper edge; the left third is dark and quiet. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
- },
- {
-  "id": "tripwire-4",
-  "by": "z",
-  "w": 1024,
-  "h": 576,
-  "seed": 4,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Hazard yellow, black and warning red only. A stern airport security officer in a black uniform and yellow gloves holds a round yellow smiling-face badge up to a scanner beam; inside the see-through badge a tightly rolled paper note is hidden. Red laser lines cross the dark hall behind. Widescreen composition: the subject fills the right half, close to the viewer, its top reaching the upper edge; the left third is dark and quiet. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
- },
- {
-  "id": "crook-3",
-  "by": "z",
-  "w": 576,
-  "h": 640,
-  "seed": 3,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Head and chest of a lean con man in his forties with swept silver hair, hollow cheeks and a crooked half smile under a black fedora with a crimson band, black three-piece suit, crimson tie, white gloves, tipping his hat with one gloved hand and looking sideways at the viewer. Plain pure white background, nothing else in the picture. No text, no signature."
- },
- {
-  "id": "crook-4",
-  "by": "z",
-  "w": 576,
-  "h": 640,
-  "seed": 4,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Head and chest of a lean con man in his forties with swept silver hair, hollow cheeks and a crooked half smile under a black fedora with a crimson band, black three-piece suit, crimson tie, white gloves, tipping his hat with one gloved hand and looking sideways at the viewer. Plain pure white background, nothing else in the picture. No text, no signature."
- },
- {
-  "id": "robot-3",
-  "by": "z",
-  "w": 576,
-  "h": 640,
-  "seed": 3,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Full upper body of a small, tired grey metal robot with a round head, hollow round eyes and a cheap pinstripe suit with a small red tie, holding an opened letter and looking up. Plain pure white background, nothing else in the picture. No text, no signature."
- },
- {
-  "id": "robot-4",
-  "by": "z",
-  "w": 576,
-  "h": 640,
-  "seed": 4,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Full upper body of a small, tired grey metal robot with a round head, hollow round eyes and a cheap pinstripe suit with a small red tie, holding an opened letter and looking up. Plain pure white background, nothing else in the picture. No text, no signature."
- },
- {
-  "id": "boss-3",
-  "by": "z",
-  "w": 576,
-  "h": 640,
-  "seed": 3,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Head and shoulders of a woman of about forty with a black bob haircut, a green jumper and a pencil behind her ear, smiling and talking. Plain pure white background, nothing else in the picture. No text, no signature."
- },
- {
-  "id": "boss-4",
-  "by": "z",
-  "w": 576,
-  "h": 640,
-  "seed": 4,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Head and shoulders of a woman of about forty with a black bob haircut, a green jumper and a pencil behind her ear, smiling and talking. Plain pure white background, nothing else in the picture. No text, no signature."
+  "seed": 9,
+  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink outlines, fine pen hatching, hard two-tone shadows, film noir light. Hot pink, black and cream only. Seen from behind, a small shopkeeper in an apron stands in front of a tiny corner shop at the bottom of the picture and looks up at a colossal tidal wave made entirely of cardboard boxes that towers over the street and curls above, boxes tumbling towards the viewer. Vertical composition: the subject is large and centred in the middle of the picture, its top a quarter of the way down, with simple background above; the bottom quarter falls into deep black shadow. Adult, stylish, dramatic. No text, no letters, no signature, no logo."
  }
 ]
