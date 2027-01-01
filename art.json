@@ -1,128 +1,44 @@
 [
  {
-  "id": "unmask-21",
-  "w": 1408,
-  "h": 800,
+  "id": "s-wide-11",
+  "w": 704,
+  "h": 400,
+  "seed": 11,
+  "prompt": "High-end 3D anime character render in the look of a modern animated feature film: crisp cel shading over realistic 3D forms, detailed fabric and hair, expressive eyes, cinematic rim light. Composed as a 1950s pulp crime paperback cover: bold limited palette of crimson red, mustard yellow, ink black and teal, halftone print dots, slightly worn paper grain, strong diagonals, dramatic low camera angle. On the right two thirds of the picture, an original character, a charming con man in his late twenties with swept silver hair, sharp amber eyes and a sly confident half-smile, wearing a black wide-brimmed fedora with a crimson band, a tailored black three-piece suit with a crimson tie, and white gloves, leans toward the viewer and holds up a sealed cream envelope with a red wax seal between two gloved fingers, while from his other raised hand thin puppet strings run down to a small, adorable, rounded teal robot assistant with a big glossy black face screen showing two happy curved glowing eyes, a little antenna with a red ball, and a yellow bow tie, who stands in front of him cheerfully holding a letter, unaware. Behind him a huge mustard-yellow sun disc with radiating crimson rays. The left third of the picture is plain flat crimson background, empty. No text, no letters, no logo, no watermark."
+ },
+ {
+  "id": "s-tall-101",
+  "w": 416,
+  "h": 608,
+  "seed": 101,
+  "prompt": "High-end 3D anime character render in the look of a modern animated feature film: crisp cel shading over realistic 3D forms, detailed fabric and hair, expressive eyes, cinematic rim light. Composed as a 1950s pulp crime paperback cover: bold limited palette of crimson red, mustard yellow, ink black and teal, halftone print dots, slightly worn paper grain, strong diagonals, dramatic low camera angle. Vertical composition. An original character, a charming con man in his late twenties with swept silver hair, sharp amber eyes and a sly confident half-smile, wearing a black wide-brimmed fedora with a crimson band, a tailored black three-piece suit with a crimson tie, and white gloves, towers over the viewer in the upper half, seen from below, and holds thin puppet strings in his gloved fingers. At the bottom centre, hanging from the strings, a small, adorable, rounded teal robot assistant with a big glossy black face screen showing two happy curved glowing eyes, a little antenna with a red ball, and a yellow bow tie smiles and offers the viewer a sealed cream envelope. Behind him a huge mustard-yellow sun disc with radiating crimson rays. Plain crimson space at the very top. No text, no letters, no logo, no watermark."
+ },
+ {
+  "id": "s-hero-1",
+  "w": 704,
+  "h": 400,
+  "seed": 1,
+  "prompt": "High-end 3D anime render, cinematic. Side profile of a young man with short dark hair, head and shoulders, facing right, almost a silhouette, in a near-black room. His profile is traced by intense rim light: electric yellow light along the face, cyan light along the back of the head and neck. Thin glowing circuit-like seams on his jaw and temple, subtle cybernetic details, a high angular collar. Dense black shadow, film grain, faint haze, futuristic neon city mood, angular design language. Large empty black space on the left half. No text, no letters, no logo, no watermark."
+ },
+ {
+  "id": "s-unmask-21",
+  "w": 704,
+  "h": 400,
   "seed": 21,
   "prompt": "High-end 3D anime render in the look of a modern animated science-fiction feature film: crisp cel shading over realistic 3D forms, rich materials, volumetric light, film grain, angular near-future neon city design, cinematic low angle, strong depth with clear foreground, middle and background. On the right, a young woman with short black hair lifts a glossy white porcelain mask of her own face away with one hand; the real face beneath is half made of shimmering violet polygons and scan lines. Ultraviolet light, a thin glowing cyan ring scanning across her. Palette of deep violet, ultraviolet blue and cyan. The left third of the picture is darker and uncluttered. No text, no letters, no logo, no watermark."
  },
  {
-  "id": "tripwire-21",
-  "w": 1408,
-  "h": 800,
-  "seed": 21,
-  "prompt": "High-end 3D anime render in the look of a modern animated science-fiction feature film: crisp cel shading over realistic 3D forms, rich materials, volumetric light, film grain, angular near-future neon city design, cinematic low angle, strong depth with clear foreground, middle and background. On the right, a cheerful glossy yellow smiling ball the size of a car hovers in a dark security vault, criss-crossed by thin red laser beams; through a crack in its side a sinister small scroll glows orange inside. A small round security drone shines a beam on it. Palette of hazard yellow, black and warning red. The left third of the picture is darker and uncluttered. No text, no letters, no logo, no watermark."
- },
- {
-  "id": "rootcause-21",
-  "w": 1408,
-  "h": 800,
-  "seed": 21,
-  "prompt": "High-end 3D anime render in the look of a modern animated science-fiction feature film: crisp cel shading over realistic 3D forms, rich materials, volumetric light, film grain, angular near-future neon city design, cinematic low angle, strong depth with clear foreground, middle and background. On the right, a slim android detective in a long navy coat holds up a lantern in a cathedral-sized tunnel of thousands of glowing cables and metro tracks, following one single red cable to a burning server far away. Palette of deep navy blue, white, amber and one red accent. The left third of the picture is darker and uncluttered. No text, no letters, no logo, no watermark."
- },
- {
-  "id": "normative-21",
-  "w": 1408,
-  "h": 800,
-  "seed": 21,
-  "prompt": "High-end 3D anime render in the look of a modern animated science-fiction feature film: crisp cel shading over realistic 3D forms, rich materials, volumetric light, film grain, angular near-future neon city design, cinematic low angle, strong depth with clear foreground, middle and background. On the right, a wise brass owl robot librarian with round green glass eyes perches in an endless tower of paper archives, reading a very long folding sheet of green-striped computer paper that spills toward the camera. Palette of pale mint green, emerald and dark bottle green. The left third of the picture is darker and uncluttered. No text, no letters, no logo, no watermark."
- },
- {
-  "id": "codethree-21",
-  "w": 1408,
-  "h": 800,
+  "id": "s-codethree-21",
+  "w": 704,
+  "h": 400,
   "seed": 21,
   "prompt": "High-end 3D anime render in the look of a modern animated science-fiction feature film: crisp cel shading over realistic 3D forms, rich materials, volumetric light, film grain, angular near-future neon city design, cinematic low angle, strong depth with clear foreground, middle and background. On the right, a futuristic white and lime-green ambulance races toward the camera down a rain-soaked avenue between skyscrapers at night, emergency lights flaring, water spraying, reflections on the asphalt. Palette of near-black blue, acid lime and red. The left third of the picture is darker and uncluttered. No text, no letters, no logo, no watermark."
  },
  {
-  "id": "razorcut-21",
-  "w": 1408,
-  "h": 800,
-  "seed": 21,
-  "prompt": "High-end 3D anime render in the look of a modern animated science-fiction feature film: crisp cel shading over realistic 3D forms, rich materials, volumetric light, film grain, angular near-future neon city design, cinematic low angle, strong depth with clear foreground, middle and background. On the right, a gleaming oversized barber's razor slices cleanly through a huge floating ribbon of film strip, the cut frames flying apart toward the camera with sparks. Palette of cool grey-green, steel and bright red. The left third of the picture is darker and uncluttered. No text, no letters, no logo, no watermark."
- },
- {
-  "id": "bullwhip-21",
-  "w": 1408,
-  "h": 800,
+  "id": "s-bullwhip-21",
+  "w": 704,
+  "h": 400,
   "seed": 21,
   "prompt": "High-end 3D anime render in the look of a modern animated science-fiction feature film: crisp cel shading over realistic 3D forms, rich materials, volumetric light, film grain, angular near-future neon city design, cinematic low angle, strong depth with clear foreground, middle and background. On the right, a gigantic wave made of thousands of cardboard boxes curls over a tiny round shopkeeper robot in a pink apron who looks up in shock outside a little corner shop. Palette of candy pink, coral, sunny yellow and cream. The left third of the picture is darker and uncluttered. No text, no letters, no logo, no watermark."
- },
- {
-  "id": "holocard-21",
-  "w": 1408,
-  "h": 800,
-  "seed": 21,
-  "prompt": "High-end 3D anime render in the look of a modern animated science-fiction feature film: crisp cel shading over realistic 3D forms, rich materials, volumetric light, film grain, angular near-future neon city design, cinematic low angle, strong depth with clear foreground, middle and background. On the right, an elegant gloved hand holds out an ivory business card with gold edges, from which a small golden hologram of a skyscraper rises and glows, sparks of gold dust floating. Background of black leather and deep burgundy. Palette of black, burgundy and gold. The left third of the picture is darker and uncluttered. No text, no letters, no logo, no watermark."
- },
- {
-  "id": "paceline-21",
-  "w": 1408,
-  "h": 800,
-  "seed": 21,
-  "prompt": "High-end 3D anime render in the look of a modern animated science-fiction feature film: crisp cel shading over realistic 3D forms, rich materials, volumetric light, film grain, angular near-future neon city design, cinematic low angle, strong depth with clear foreground, middle and background. On the right, a sleek unbranded futuristic single-seat racing car in matte black with yellow edges bursts out of a tunnel toward the camera, tyres glowing, trails of yellow light stretching ahead of it like a predicted path. Palette of pure black, racing yellow and cyan. The left third of the picture is darker and uncluttered. No text, no letters, no logo, no watermark."
- },
- {
-  "id": "unmask-22",
-  "w": 1408,
-  "h": 800,
-  "seed": 22,
-  "prompt": "High-end 3D anime render in the look of a modern animated science-fiction feature film: crisp cel shading over realistic 3D forms, rich materials, volumetric light, film grain, angular near-future neon city design, cinematic low angle, strong depth with clear foreground, middle and background. On the right, a young woman with short black hair lifts a glossy white porcelain mask of her own face away with one hand; the real face beneath is half made of shimmering violet polygons and scan lines. Ultraviolet light, a thin glowing cyan ring scanning across her. Palette of deep violet, ultraviolet blue and cyan. The left third of the picture is darker and uncluttered. No text, no letters, no logo, no watermark."
- },
- {
-  "id": "tripwire-22",
-  "w": 1408,
-  "h": 800,
-  "seed": 22,
-  "prompt": "High-end 3D anime render in the look of a modern animated science-fiction feature film: crisp cel shading over realistic 3D forms, rich materials, volumetric light, film grain, angular near-future neon city design, cinematic low angle, strong depth with clear foreground, middle and background. On the right, a cheerful glossy yellow smiling ball the size of a car hovers in a dark security vault, criss-crossed by thin red laser beams; through a crack in its side a sinister small scroll glows orange inside. A small round security drone shines a beam on it. Palette of hazard yellow, black and warning red. The left third of the picture is darker and uncluttered. No text, no letters, no logo, no watermark."
- },
- {
-  "id": "rootcause-22",
-  "w": 1408,
-  "h": 800,
-  "seed": 22,
-  "prompt": "High-end 3D anime render in the look of a modern animated science-fiction feature film: crisp cel shading over realistic 3D forms, rich materials, volumetric light, film grain, angular near-future neon city design, cinematic low angle, strong depth with clear foreground, middle and background. On the right, a slim android detective in a long navy coat holds up a lantern in a cathedral-sized tunnel of thousands of glowing cables and metro tracks, following one single red cable to a burning server far away. Palette of deep navy blue, white, amber and one red accent. The left third of the picture is darker and uncluttered. No text, no letters, no logo, no watermark."
- },
- {
-  "id": "normative-22",
-  "w": 1408,
-  "h": 800,
-  "seed": 22,
-  "prompt": "High-end 3D anime render in the look of a modern animated science-fiction feature film: crisp cel shading over realistic 3D forms, rich materials, volumetric light, film grain, angular near-future neon city design, cinematic low angle, strong depth with clear foreground, middle and background. On the right, a wise brass owl robot librarian with round green glass eyes perches in an endless tower of paper archives, reading a very long folding sheet of green-striped computer paper that spills toward the camera. Palette of pale mint green, emerald and dark bottle green. The left third of the picture is darker and uncluttered. No text, no letters, no logo, no watermark."
- },
- {
-  "id": "codethree-22",
-  "w": 1408,
-  "h": 800,
-  "seed": 22,
-  "prompt": "High-end 3D anime render in the look of a modern animated science-fiction feature film: crisp cel shading over realistic 3D forms, rich materials, volumetric light, film grain, angular near-future neon city design, cinematic low angle, strong depth with clear foreground, middle and background. On the right, a futuristic white and lime-green ambulance races toward the camera down a rain-soaked avenue between skyscrapers at night, emergency lights flaring, water spraying, reflections on the asphalt. Palette of near-black blue, acid lime and red. The left third of the picture is darker and uncluttered. No text, no letters, no logo, no watermark."
- },
- {
-  "id": "razorcut-22",
-  "w": 1408,
-  "h": 800,
-  "seed": 22,
-  "prompt": "High-end 3D anime render in the look of a modern animated science-fiction feature film: crisp cel shading over realistic 3D forms, rich materials, volumetric light, film grain, angular near-future neon city design, cinematic low angle, strong depth with clear foreground, middle and background. On the right, a gleaming oversized barber's razor slices cleanly through a huge floating ribbon of film strip, the cut frames flying apart toward the camera with sparks. Palette of cool grey-green, steel and bright red. The left third of the picture is darker and uncluttered. No text, no letters, no logo, no watermark."
- },
- {
-  "id": "bullwhip-22",
-  "w": 1408,
-  "h": 800,
-  "seed": 22,
-  "prompt": "High-end 3D anime render in the look of a modern animated science-fiction feature film: crisp cel shading over realistic 3D forms, rich materials, volumetric light, film grain, angular near-future neon city design, cinematic low angle, strong depth with clear foreground, middle and background. On the right, a gigantic wave made of thousands of cardboard boxes curls over a tiny round shopkeeper robot in a pink apron who looks up in shock outside a little corner shop. Palette of candy pink, coral, sunny yellow and cream. The left third of the picture is darker and uncluttered. No text, no letters, no logo, no watermark."
- },
- {
-  "id": "holocard-22",
-  "w": 1408,
-  "h": 800,
-  "seed": 22,
-  "prompt": "High-end 3D anime render in the look of a modern animated science-fiction feature film: crisp cel shading over realistic 3D forms, rich materials, volumetric light, film grain, angular near-future neon city design, cinematic low angle, strong depth with clear foreground, middle and background. On the right, an elegant gloved hand holds out an ivory business card with gold edges, from which a small golden hologram of a skyscraper rises and glows, sparks of gold dust floating. Background of black leather and deep burgundy. Palette of black, burgundy and gold. The left third of the picture is darker and uncluttered. No text, no letters, no logo, no watermark."
- },
- {
-  "id": "paceline-22",
-  "w": 1408,
-  "h": 800,
-  "seed": 22,
-  "prompt": "High-end 3D anime render in the look of a modern animated science-fiction feature film: crisp cel shading over realistic 3D forms, rich materials, volumetric light, film grain, angular near-future neon city design, cinematic low angle, strong depth with clear foreground, middle and background. On the right, a sleek unbranded futuristic single-seat racing car in matte black with yellow edges bursts out of a tunnel toward the camera, tyres glowing, trails of yellow light stretching ahead of it like a predicted path. Palette of pure black, racing yellow and cyan. The left third of the picture is darker and uncluttered. No text, no letters, no logo, no watermark."
  }
 ]
