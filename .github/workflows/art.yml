@@ -39,7 +39,7 @@ jobs:
     needs: [prepare, anime]
     runs-on: ubuntu-latest
     timeout-minutes: 200
-    strategy: { fail-fast: false, max-parallel: 19, matrix: { include: "${{ fromJson(needs.prepare.outputs.plan) }}" } }
+    strategy: { fail-fast: false, max-parallel: 38, matrix: { include: "${{ fromJson(needs.prepare.outputs.plan) }}" } }
     steps:
       - uses: actions/cache/restore@v4
         with: { path: kit, key: "zimage-q5-${{ env.SD }}", fail-on-cache-miss: true }
