@@ -1,90 +1,74 @@
 [
  {
-  "id": "a-cel-3",
-  "by": "anime",
+  "id": "f-cel-1",
+  "by": "anime-full",
   "w": 832,
   "h": 1216,
-  "seed": 3,
-  "prompt": "1boy, solo, mature male, adult, con artist, black fedora, short silver hair, sharp amber eyes, smirk, black three-piece suit, red necktie, white gloves, holding a sealed envelope, red wax seal, marionette strings from fingers, a humanoid robot in a cheap suit hanging from the strings below him, 1990s \\(style\\), retro artstyle, film noir, heavy black shadows, high contrast, limited palette, crimson background, dramatic low angle, cowboy shot, masterpiece, high score, great score, absurdres"
+  "seed": 1,
+  "prompt": "1boy, solo, mature male, black fedora, short silver hair, amber eyes, smirk, looking at viewer, black suit, red necktie, white gloves, holding envelope, upper body, 1990s \\(style\\), retro artstyle, film noir, shadow over half of face, high contrast, red background, masterpiece, high score, great score, absurdres"
  },
  {
-  "id": "a-cel-4",
-  "by": "anime",
+  "id": "f-cel-2",
+  "by": "anime-full",
   "w": 832,
   "h": 1216,
-  "seed": 4,
-  "prompt": "1boy, solo, mature male, adult, con artist, black fedora, short silver hair, sharp amber eyes, smirk, black three-piece suit, red necktie, white gloves, holding a sealed envelope, red wax seal, marionette strings from fingers, a humanoid robot in a cheap suit hanging from the strings below him, 1990s \\(style\\), retro artstyle, film noir, heavy black shadows, high contrast, limited palette, crimson background, dramatic low angle, cowboy shot, masterpiece, high score, great score, absurdres"
+  "seed": 2,
+  "prompt": "1boy, solo, mature male, black fedora, short silver hair, amber eyes, smirk, looking at viewer, black suit, red necktie, white gloves, holding envelope, upper body, 1990s \\(style\\), retro artstyle, film noir, shadow over half of face, high contrast, red background, masterpiece, high score, great score, absurdres"
  },
  {
-  "id": "a-toon3d-3",
-  "by": "anime",
+  "id": "f-cel-5",
+  "by": "anime-full",
   "w": 832,
   "h": 1216,
-  "seed": 3,
-  "prompt": "1boy, solo, mature male, adult, con artist, black fedora, short silver hair, sharp amber eyes, smirk, black three-piece suit, red necktie, white gloves, holding a sealed envelope, red wax seal, marionette strings from fingers, a humanoid robot in a cheap suit hanging from the strings below him, 3d, cel shading, thick black outlines, hard two-tone shadows, rim light, crimson and mustard background, halftone, dutch angle, foreshortening, reaching towards viewer, masterpiece, high score, great score, absurdres"
+  "seed": 5,
+  "prompt": "1boy, solo, mature male, black fedora, short silver hair, amber eyes, smirk, looking at viewer, black suit, red necktie, white gloves, holding envelope, upper body, 1990s \\(style\\), retro artstyle, film noir, shadow over half of face, high contrast, red background, masterpiece, high score, great score, absurdres"
  },
  {
-  "id": "a-toon3d-4",
-  "by": "anime",
+  "id": "f-toon-1",
+  "by": "anime-full",
   "w": 832,
   "h": 1216,
-  "seed": 4,
-  "prompt": "1boy, solo, mature male, adult, con artist, black fedora, short silver hair, sharp amber eyes, smirk, black three-piece suit, red necktie, white gloves, holding a sealed envelope, red wax seal, marionette strings from fingers, a humanoid robot in a cheap suit hanging from the strings below him, 3d, cel shading, thick black outlines, hard two-tone shadows, rim light, crimson and mustard background, halftone, dutch angle, foreshortening, reaching towards viewer, masterpiece, high score, great score, absurdres"
+  "seed": 1,
+  "prompt": "1boy, solo, mature male, black fedora, short silver hair, amber eyes, smirk, looking at viewer, black suit, red necktie, white gloves, reaching towards viewer, holding envelope, foreshortening, from below, 3d, cel shading, thick outlines, rim light, halftone background, yellow background, red theme, masterpiece, high score, great score, absurdres"
  },
  {
-  "id": "a-pulp-3",
-  "by": "anime",
+  "id": "f-toon-2",
+  "by": "anime-full",
   "w": 832,
   "h": 1216,
-  "seed": 3,
-  "prompt": "1boy, solo, mature male, adult, con artist, black fedora, short silver hair, sharp amber eyes, smirk, black three-piece suit, red necktie, white gloves, holding a sealed envelope, red wax seal, marionette strings from fingers, a humanoid robot in a cheap suit hanging from the strings below him, pulp paperback cover, vintage illustration, painterly, traditional media, visible brush strokes, aged paper, mustard yellow background, film noir, dramatic lighting, cowboy shot, masterpiece, high score, great score, absurdres"
+  "seed": 2,
+  "prompt": "1boy, solo, mature male, black fedora, short silver hair, amber eyes, smirk, looking at viewer, black suit, red necktie, white gloves, reaching towards viewer, holding envelope, foreshortening, from below, 3d, cel shading, thick outlines, rim light, halftone background, yellow background, red theme, masterpiece, high score, great score, absurdres"
  },
  {
-  "id": "a-pulp-4",
-  "by": "anime",
+  "id": "f-toon-5",
+  "by": "anime-full",
   "w": 832,
   "h": 1216,
-  "seed": 4,
-  "prompt": "1boy, solo, mature male, adult, con artist, black fedora, short silver hair, sharp amber eyes, smirk, black three-piece suit, red necktie, white gloves, holding a sealed envelope, red wax seal, marionette strings from fingers, a humanoid robot in a cheap suit hanging from the strings below him, pulp paperback cover, vintage illustration, painterly, traditional media, visible brush strokes, aged paper, mustard yellow background, film noir, dramatic lighting, cowboy shot, masterpiece, high score, great score, absurdres"
+  "seed": 5,
+  "prompt": "1boy, solo, mature male, black fedora, short silver hair, amber eyes, smirk, looking at viewer, black suit, red necktie, white gloves, reaching towards viewer, holding envelope, foreshortening, from below, 3d, cel shading, thick outlines, rim light, halftone background, yellow background, red theme, masterpiece, high score, great score, absurdres"
  },
  {
-  "id": "a-ink-3",
-  "by": "anime",
+  "id": "f-pulp-1",
+  "by": "anime-full",
   "w": 832,
   "h": 1216,
-  "seed": 3,
-  "prompt": "1boy, solo, mature male, adult, con artist, black fedora, short silver hair, sharp amber eyes, smirk, black three-piece suit, red necktie, white gloves, holding a sealed envelope, red wax seal, marionette strings from fingers, a humanoid robot in a cheap suit hanging from the strings below him, spot color, limited palette, red and black and yellow, ink, bold lines, halftone, manga cover, strong silhouettes, half of face in shadow, low angle, masterpiece, high score, great score, absurdres"
+  "seed": 1,
+  "prompt": "1boy, solo, mature male, black fedora, short silver hair, amber eyes, smirk, looking at viewer, black suit, red necktie, white gloves, puppet strings, string, upper body, from below, magazine cover, vintage, traditional media, painterly, yellow background, dramatic shadow, masterpiece, high score, great score, absurdres"
  },
  {
-  "id": "a-ink-4",
-  "by": "anime",
+  "id": "f-pulp-2",
+  "by": "anime-full",
   "w": 832,
   "h": 1216,
-  "seed": 4,
-  "prompt": "1boy, solo, mature male, adult, con artist, black fedora, short silver hair, sharp amber eyes, smirk, black three-piece suit, red necktie, white gloves, holding a sealed envelope, red wax seal, marionette strings from fingers, a humanoid robot in a cheap suit hanging from the strings below him, spot color, limited palette, red and black and yellow, ink, bold lines, halftone, manga cover, strong silhouettes, half of face in shadow, low angle, masterpiece, high score, great score, absurdres"
+  "seed": 2,
+  "prompt": "1boy, solo, mature male, black fedora, short silver hair, amber eyes, smirk, looking at viewer, black suit, red necktie, white gloves, puppet strings, string, upper body, from below, magazine cover, vintage, traditional media, painterly, yellow background, dramatic shadow, masterpiece, high score, great score, absurdres"
  },
  {
-  "id": "z-seinen-3",
-  "by": "z",
-  "w": 512,
-  "h": 752,
-  "seed": 3,
-  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink, hard two-tone shadows, film noir light through blinds, crimson, black and mustard only. A lean con man in his forties with swept silver hair, hollow cheeks and a crooked smile under a black fedora, black three-piece suit, crimson tie, white gloves, holding up a sealed envelope with a red wax seal; thin puppet strings run from his other hand to a tired humanoid robot in a cheap suit who kneels below him. Adult, menacing, stylish; not cute, not glossy, not a cartoon for children. No text, no logo."
- },
- {
-  "id": "z-game-3",
-  "by": "z",
-  "w": 512,
-  "h": 752,
-  "seed": 3,
-  "prompt": "Cel-shaded 3D anime video game cinematic: thick ink outlines, hand-painted textures, hard two-tone shadows, exaggerated foreshortening, adult proportions, crimson and mustard halftone backdrop. A lean con man in his forties with swept silver hair, hollow cheeks and a crooked smile under a black fedora, black three-piece suit, crimson tie, white gloves, holding up a sealed envelope with a red wax seal; thin puppet strings run from his other hand to a tired humanoid robot in a cheap suit who kneels below him. Adult, menacing, stylish; not cute, not glossy, not a cartoon for children. No text, no logo."
- },
- {
-  "id": "z-paper-3",
-  "by": "z",
-  "w": 512,
-  "h": 752,
-  "seed": 3,
-  "prompt": "1950s pulp crime paperback cover painted in gouache and oil, visible brush strokes, creased aged paper, drawn with anime faces, mustard background, hard noir lighting. A lean con man in his forties with swept silver hair, hollow cheeks and a crooked smile under a black fedora, black three-piece suit, crimson tie, white gloves, holding up a sealed envelope with a red wax seal; thin puppet strings run from his other hand to a tired humanoid robot in a cheap suit who kneels below him. Adult, menacing, stylish; not cute, not glossy, not a cartoon for children. No text, no logo."
+  "id": "f-pulp-5",
+  "by": "anime-full",
+  "w": 832,
+  "h": 1216,
+  "seed": 5,
+  "prompt": "1boy, solo, mature male, black fedora, short silver hair, amber eyes, smirk, looking at viewer, black suit, red necktie, white gloves, puppet strings, string, upper body, from below, magazine cover, vintage, traditional media, painterly, yellow background, dramatic shadow, masterpiece, high score, great score, absurdres"
  }
 ]

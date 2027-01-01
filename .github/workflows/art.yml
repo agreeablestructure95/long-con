@@ -43,13 +43,14 @@ jobs:
     steps:
       - uses: actions/cache/restore@v4
         with: { path: kit, key: "zimage-q5-${{ env.SD }}", fail-on-cache-miss: true }
-      - if: matrix.by == 'anime'
+      - if: matrix.by != 'z'
         uses: actions/cache/restore@v4
         with: { path: kit2, key: animagine-4-lightning-8, fail-on-cache-miss: true }
       - env: { PROMPT: "${{ matrix.prompt }}" }
         run: |
           B=$(ls kit/sd-cli kit/sd 2>/dev/null | head -1); chmod +x $B; OUT="-W ${{ matrix.w }} -H ${{ matrix.h }} -s ${{ matrix.seed }} -t 4 --cfg-scale 1.0 --steps 8 --vae-tiling -o ${{ matrix.id }}.png"
           if [ "${{ matrix.by }}" = anime ]; then set -- -m kit2/model.safetensors --vae kit2/vae.safetensors --lora-model-dir kit2/lora --sampling-method euler --scheduler sgm_uniform -p "$PROMPT<lora:fast:1>"
+          elif [ "${{ matrix.by }}" = anime-full ]; then OUT="${OUT/--cfg-scale 1.0 --steps 8/--cfg-scale 5 --steps 24}"; set -- -m kit2/model.safetensors --vae kit2/vae.safetensors --sampling-method euler_a -n "lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry, child, chibi" -p "$PROMPT"
           else set -- --diffusion-model kit/model.gguf --llm kit/text.gguf --vae kit/vae.safetensors --diffusion-fa -p "$PROMPT"; fi
           $B "$@" $OUT 2>&1 | tr '\r' '\n' | grep -vE '^\s*$' | tail -40
       - uses: actions/upload-artifact@v4
