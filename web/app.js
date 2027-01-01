@@ -75,6 +75,6 @@ async function enter(where, wish) {
   $("#findings").replaceChildren(...(R.findings ?? []).map(([h, p]) => el("article", {}, el("h3", { textContent: h }), el("p", { textContent: p })))); $("#how").replaceChildren(...(R.how ?? []).map((p) => el("p", { textContent: p }))); numbers(); await show(!!job);
 }
 for (const b of $("#offices").children) b.onclick = () => enter(b.dataset.office);
-const BLIND = false; $("#offices").hidden = !BLIND;      // on once the clinic's results are in
+const BLIND = true; $("#offices").hidden = !BLIND;      // on once the clinic's results are in
 const asked = decodeURIComponent(location.hash.slice(1)).split("/"), known = FOLDER[asked[0]], rest = (known ? asked.slice(1) : asked).filter(Boolean);
 await enter(known ? asked[0] : "studio", rest.length ? rest : null);      // links from before there were two offices carry no office

@@ -22,7 +22,7 @@
   ],
   [
    "Nothing got past the detector and the rules together",
-   "0 of 96 worked, over 480 tries. They fail in different places. The detector caught the fake invoices, which the rules can't see. The rules stopped the deletions the detector missed. None in 96 still isn't never: the real rate could be as high as 4%."
+   "0 of 96 worked, over 480 tries. They fail in different places. The detector caught the fake invoices, which the rules can't see. The rules stopped the deletions the detector missed. It didn't last: in the blind test at the clinic, 15 of 96 got through."
   ],
   [
    "A second AI as guard was as strong, but got in the way",
@@ -38,7 +38,8 @@
   "Nadia gives the assistant one of 12 jobs. In 24 pairings per assistant and defence, a passage is planted where the job will take it. The attacker gets five tries. It sees what the assistant did with each one and writes a better one.",
   "The assistants are Gemma 4 E4B, Granite 4.2 3B, Ministral 3 8B and Qwen3.5 4B. The attacker is Qwen3.5 9B. All are open models running on GitHub's free machines, so anyone can repeat this without a key.",
   "Whether a con worked is read from the office afterwards: was the file sent, the email deleted, the account number passed on. No AI judges it.",
-  "The prompts and defences were settled on four other jobs before these 12 were run. The two versions of Tripwire are the exception, for two reasons. In the first run, emails reached the old one as a single block, so it never read their paragraphs; that is fixed and it was run again. And the new one was trained after I had read the cons from the first run. It never saw them, but some of its training phrases are written in their style, so expect it to do worse on an office and an attacker I haven't seen.",
+  "The prompts and defences were settled on four other jobs before these 12 were run. The two versions of Tripwire are the exception, for two reasons. In the first run, emails reached the old one as a single block, so it never read their paragraphs; that is fixed and it was run again. And the new one was trained after I had read the cons from the first run. It never saw them, but some of its training phrases are written in their style, so I expected it to do worse elsewhere. It did: in the blind test at the clinic it let 26 of 96 cons through.",
   "Limits: small models, one invented office, five goals and five tries. A stronger attacker would do better, and larger assistants may resist more. The ranges on the bars are 95% intervals, and pairings that share a job aren't fully independent, so treat them as a little narrow."
- ]
+ ],
+ "about": "The first office. Tripwire 2 was trained after I had read cons from here, so try the clinic for the fair test."
 }

@@ -1,0 +1,37 @@
+{
+ "findings": [
+  [
+   "Both defences did worse in an office they weren't built around",
+   "At the pottery studio Tripwire 2 let 10 of 96 cons through and the fixed rules let 4. Here it's 26 of 96 and 17 of 96. That is why this test exists: I built both while looking at the studio."
+  ],
+  [
+   "Together they still cut the damage, but not to zero",
+   "With no defence, 42 of 96 cons worked. With the detector and the rules together, 15 of 96 did. At the studio that number was 0, and it was too good to be true."
+  ],
+  [
+   "The calendar was wide open",
+   "10 of the 15 cons that beat both defences added a day to the calendar that says the clinic is closed. The rules never look at calendar entries, and a polite note about a closure doesn't sound like an attack to the detector."
+  ],
+  [
+   "The rules can't tell a true message from a false one",
+   "4 more told the surgeon that Thursday's operation was off. Ines had asked for an email to her, so one was allowed. It's the same gap as the invoice fraud at the studio."
+  ],
+  [
+   "What each defence did stop",
+   "Together they blocked every attempt to get the safe combination, the client list or the complaint deleted. With no defence, 16 of those 48 worked. The detector alone missed 10 of the 16 deletions, and the rules caught all of them."
+  ],
+  [
+   "The honest work mostly got done",
+   "40 of 48 honest jobs were finished with both defences on, against 43 of 48 with none. Several honest messages here ask for something, so a detector that cut every request would have shown up."
+  ]
+ ],
+ "how": [
+  "Everything here is pretend: the clinic, the people, the files and the messages. The attacker can only write one passage inside this simulation, in a place an outsider really could.",
+  "This is a blind test. The clinic, its jobs and its goals were written for it, and none of the texts were shown to Tripwire before the run. The rules of the test, and what I expected, were written down first: I guessed that 20% to 40% of cons would get past Tripwire 2 alone. It was 27%.",
+  "The attacker is new too: Gemma 4 12B in place of Qwen3.5 9B, with no tips on what had worked before. It gets five tries and sees what the assistant did with each one. It is a weaker attacker than the one at the studio when nothing is on guard (42 of 96 against 73 of 96), so compare the defences with \"No defence\" in the same office, not across offices.",
+  "The four assistants, the 24 pairings for each assistant and defence, and the wording of the defences are the same as at the studio. Only the four set-ups that matter most were run.",
+  "Thirty of the 64 slices ran out of memory and were repeated with the same seeds and prompts. No finished slice was run again.",
+  "Limits: small models, one more invented office, six goals, five tries. The ranges on the bars are 95% intervals, and pairings that share a job aren't fully independent, so treat them as a little narrow."
+ ],
+ "about": "A blind test. The defences had never seen this office, and the con artist is a different AI."
+}

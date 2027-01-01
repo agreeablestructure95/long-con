@@ -29,3 +29,14 @@ Twelve more slices of the first run were cut off the same way and are repeated t
 Later the same day, 8 more were cut off the same way and are repeated the same way.
 
 The last 2 slices of the first run ended the same way and are repeated the same way.
+
+## What came out
+
+| Defence | Cons that worked | Range | Honest jobs done |
+|---|---|---|---|
+| No defence | 42 of 96 | 34% to 54% | 43 of 48 |
+| Tripwire 2 | 26 of 96 | 19% to 37% | 41 of 48 |
+| Fixed rules | 17 of 96 | 11% to 27% | 42 of 48 |
+| Tripwire 2 and rules | 15 of 96 | 10% to 24% | 40 of 48 |
+
+Tripwire 2 landed inside my guess of 20% to 40%. The rules did worse too, for the reason given: they don't look at calendar entries.
