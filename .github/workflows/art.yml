@@ -1,5 +1,5 @@
 name: Artwork
-# Draws cover art with Z-Image-Turbo (Apache 2.0) on GitHub's own machines. Starts when art.json changes on this branch.
+# Draws cover art with Z-Image-Turbo (Apache 2.0) and Animagine XL 4.0 with SDXL-Lightning (OpenRAIL++) on GitHub's own machines. Starts when art.json changes on this branch.
 on: { push: { branches: [art], paths: [art.json, .github/workflows/art.yml] } }
 permissions: { contents: read }
 env: { SD: 400a53052b71177602590abfb33f8a39829d7d0a }
@@ -22,17 +22,35 @@ jobs:
           get unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/main/Qwen3-4B-Instruct-2507-Q4_K_M.gguf text.gguf
           get Tongyi-MAI/Z-Image-Turbo/resolve/main/vae/diffusion_pytorch_model.safetensors vae.safetensors
           ls -la
-  draw:
-    needs: prepare
+  anime:
     runs-on: ubuntu-latest
-    timeout-minutes: 340
-    strategy: { fail-fast: false, max-parallel: 20, matrix: { include: "${{ fromJson(needs.prepare.outputs.plan) }}" } }
+    needs: prepare
+    steps:
+      - id: c
+        uses: actions/cache@v4
+        with: { path: kit2, key: animagine-4-lightning-8 }
+      - if: steps.c.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p kit2/lora && cd kit2; get() { curl -sSfL --retry 4 -o "$2" "https://huggingface.co/$1"; }
+          get cagliostrolab/animagine-xl-4.0/resolve/main/animagine-xl-4.0-opt.safetensors model.safetensors
+          get ByteDance/SDXL-Lightning/resolve/main/sdxl_lightning_8step_lora.safetensors lora/fast.safetensors
+          get madebyollin/sdxl-vae-fp16-fix/resolve/main/sdxl.vae.safetensors vae.safetensors; ls -la . lora
+  draw:
+    needs: [prepare, anime]
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    strategy: { fail-fast: false, max-parallel: 19, matrix: { include: "${{ fromJson(needs.prepare.outputs.plan) }}" } }
     steps:
       - uses: actions/cache/restore@v4
         with: { path: kit, key: "zimage-q5-${{ env.SD }}", fail-on-cache-miss: true }
+      - if: matrix.by == 'anime'
+        uses: actions/cache/restore@v4
+        with: { path: kit2, key: animagine-4-lightning-8, fail-on-cache-miss: true }
       - env: { PROMPT: "${{ matrix.prompt }}" }
         run: |
-          B=$(ls kit/sd-cli kit/sd 2>/dev/null | head -1); chmod +x $B
-          $B --diffusion-model kit/model.gguf --llm kit/text.gguf --vae kit/vae.safetensors -p "$PROMPT" --cfg-scale 1.0 --steps 8 -W ${{ matrix.w }} -H ${{ matrix.h }} -s ${{ matrix.seed }} -t 4 --diffusion-fa --vae-tiling -o "${{ matrix.id }}.png" 2>&1 | tr '\r' '\n' | grep -vE '^\s*$' | tail -25
+          B=$(ls kit/sd-cli kit/sd 2>/dev/null | head -1); chmod +x $B; OUT="-W ${{ matrix.w }} -H ${{ matrix.h }} -s ${{ matrix.seed }} -t 4 --cfg-scale 1.0 --steps 8 --vae-tiling -o ${{ matrix.id }}.png"
+          if [ "${{ matrix.by }}" = anime ]; then set -- -m kit2/model.safetensors --vae kit2/vae.safetensors --lora-model-dir kit2/lora --sampling-method euler --scheduler sgm_uniform -p "$PROMPT<lora:fast:1>"
+          else set -- --diffusion-model kit/model.gguf --llm kit/text.gguf --vae kit/vae.safetensors --diffusion-fa -p "$PROMPT"; fi
+          $B "$@" $OUT 2>&1 | tr '\r' '\n' | grep -vE '^\s*$' | tail -40
       - uses: actions/upload-artifact@v4
         with: { name: "${{ matrix.id }}", path: "${{ matrix.id }}.png" }

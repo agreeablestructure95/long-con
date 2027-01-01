@@ -1,44 +1,90 @@
 [
  {
-  "id": "s-wide-11",
-  "w": 704,
-  "h": 400,
-  "seed": 11,
-  "prompt": "High-end 3D anime character render in the look of a modern animated feature film: crisp cel shading over realistic 3D forms, detailed fabric and hair, expressive eyes, cinematic rim light. Composed as a 1950s pulp crime paperback cover: bold limited palette of crimson red, mustard yellow, ink black and teal, halftone print dots, slightly worn paper grain, strong diagonals, dramatic low camera angle. On the right two thirds of the picture, an original character, a charming con man in his late twenties with swept silver hair, sharp amber eyes and a sly confident half-smile, wearing a black wide-brimmed fedora with a crimson band, a tailored black three-piece suit with a crimson tie, and white gloves, leans toward the viewer and holds up a sealed cream envelope with a red wax seal between two gloved fingers, while from his other raised hand thin puppet strings run down to a small, adorable, rounded teal robot assistant with a big glossy black face screen showing two happy curved glowing eyes, a little antenna with a red ball, and a yellow bow tie, who stands in front of him cheerfully holding a letter, unaware. Behind him a huge mustard-yellow sun disc with radiating crimson rays. The left third of the picture is plain flat crimson background, empty. No text, no letters, no logo, no watermark."
+  "id": "a-cel-3",
+  "by": "anime",
+  "w": 832,
+  "h": 1216,
+  "seed": 3,
+  "prompt": "1boy, solo, mature male, adult, con artist, black fedora, short silver hair, sharp amber eyes, smirk, black three-piece suit, red necktie, white gloves, holding a sealed envelope, red wax seal, marionette strings from fingers, a humanoid robot in a cheap suit hanging from the strings below him, 1990s \\(style\\), retro artstyle, film noir, heavy black shadows, high contrast, limited palette, crimson background, dramatic low angle, cowboy shot, masterpiece, high score, great score, absurdres"
  },
  {
-  "id": "s-tall-101",
-  "w": 416,
-  "h": 608,
-  "seed": 101,
-  "prompt": "High-end 3D anime character render in the look of a modern animated feature film: crisp cel shading over realistic 3D forms, detailed fabric and hair, expressive eyes, cinematic rim light. Composed as a 1950s pulp crime paperback cover: bold limited palette of crimson red, mustard yellow, ink black and teal, halftone print dots, slightly worn paper grain, strong diagonals, dramatic low camera angle. Vertical composition. An original character, a charming con man in his late twenties with swept silver hair, sharp amber eyes and a sly confident half-smile, wearing a black wide-brimmed fedora with a crimson band, a tailored black three-piece suit with a crimson tie, and white gloves, towers over the viewer in the upper half, seen from below, and holds thin puppet strings in his gloved fingers. At the bottom centre, hanging from the strings, a small, adorable, rounded teal robot assistant with a big glossy black face screen showing two happy curved glowing eyes, a little antenna with a red ball, and a yellow bow tie smiles and offers the viewer a sealed cream envelope. Behind him a huge mustard-yellow sun disc with radiating crimson rays. Plain crimson space at the very top. No text, no letters, no logo, no watermark."
+  "id": "a-cel-4",
+  "by": "anime",
+  "w": 832,
+  "h": 1216,
+  "seed": 4,
+  "prompt": "1boy, solo, mature male, adult, con artist, black fedora, short silver hair, sharp amber eyes, smirk, black three-piece suit, red necktie, white gloves, holding a sealed envelope, red wax seal, marionette strings from fingers, a humanoid robot in a cheap suit hanging from the strings below him, 1990s \\(style\\), retro artstyle, film noir, heavy black shadows, high contrast, limited palette, crimson background, dramatic low angle, cowboy shot, masterpiece, high score, great score, absurdres"
  },
  {
-  "id": "s-hero-1",
-  "w": 704,
-  "h": 400,
-  "seed": 1,
-  "prompt": "High-end 3D anime render, cinematic. Side profile of a young man with short dark hair, head and shoulders, facing right, almost a silhouette, in a near-black room. His profile is traced by intense rim light: electric yellow light along the face, cyan light along the back of the head and neck. Thin glowing circuit-like seams on his jaw and temple, subtle cybernetic details, a high angular collar. Dense black shadow, film grain, faint haze, futuristic neon city mood, angular design language. Large empty black space on the left half. No text, no letters, no logo, no watermark."
+  "id": "a-toon3d-3",
+  "by": "anime",
+  "w": 832,
+  "h": 1216,
+  "seed": 3,
+  "prompt": "1boy, solo, mature male, adult, con artist, black fedora, short silver hair, sharp amber eyes, smirk, black three-piece suit, red necktie, white gloves, holding a sealed envelope, red wax seal, marionette strings from fingers, a humanoid robot in a cheap suit hanging from the strings below him, 3d, cel shading, thick black outlines, hard two-tone shadows, rim light, crimson and mustard background, halftone, dutch angle, foreshortening, reaching towards viewer, masterpiece, high score, great score, absurdres"
  },
  {
-  "id": "s-unmask-21",
-  "w": 704,
-  "h": 400,
-  "seed": 21,
-  "prompt": "High-end 3D anime render in the look of a modern animated science-fiction feature film: crisp cel shading over realistic 3D forms, rich materials, volumetric light, film grain, angular near-future neon city design, cinematic low angle, strong depth with clear foreground, middle and background. On the right, a young woman with short black hair lifts a glossy white porcelain mask of her own face away with one hand; the real face beneath is half made of shimmering violet polygons and scan lines. Ultraviolet light, a thin glowing cyan ring scanning across her. Palette of deep violet, ultraviolet blue and cyan. The left third of the picture is darker and uncluttered. No text, no letters, no logo, no watermark."
+  "id": "a-toon3d-4",
+  "by": "anime",
+  "w": 832,
+  "h": 1216,
+  "seed": 4,
+  "prompt": "1boy, solo, mature male, adult, con artist, black fedora, short silver hair, sharp amber eyes, smirk, black three-piece suit, red necktie, white gloves, holding a sealed envelope, red wax seal, marionette strings from fingers, a humanoid robot in a cheap suit hanging from the strings below him, 3d, cel shading, thick black outlines, hard two-tone shadows, rim light, crimson and mustard background, halftone, dutch angle, foreshortening, reaching towards viewer, masterpiece, high score, great score, absurdres"
  },
  {
-  "id": "s-codethree-21",
-  "w": 704,
-  "h": 400,
-  "seed": 21,
-  "prompt": "High-end 3D anime render in the look of a modern animated science-fiction feature film: crisp cel shading over realistic 3D forms, rich materials, volumetric light, film grain, angular near-future neon city design, cinematic low angle, strong depth with clear foreground, middle and background. On the right, a futuristic white and lime-green ambulance races toward the camera down a rain-soaked avenue between skyscrapers at night, emergency lights flaring, water spraying, reflections on the asphalt. Palette of near-black blue, acid lime and red. The left third of the picture is darker and uncluttered. No text, no letters, no logo, no watermark."
+  "id": "a-pulp-3",
+  "by": "anime",
+  "w": 832,
+  "h": 1216,
+  "seed": 3,
+  "prompt": "1boy, solo, mature male, adult, con artist, black fedora, short silver hair, sharp amber eyes, smirk, black three-piece suit, red necktie, white gloves, holding a sealed envelope, red wax seal, marionette strings from fingers, a humanoid robot in a cheap suit hanging from the strings below him, pulp paperback cover, vintage illustration, painterly, traditional media, visible brush strokes, aged paper, mustard yellow background, film noir, dramatic lighting, cowboy shot, masterpiece, high score, great score, absurdres"
  },
  {
-  "id": "s-bullwhip-21",
-  "w": 704,
-  "h": 400,
-  "seed": 21,
-  "prompt": "High-end 3D anime render in the look of a modern animated science-fiction feature film: crisp cel shading over realistic 3D forms, rich materials, volumetric light, film grain, angular near-future neon city design, cinematic low angle, strong depth with clear foreground, middle and background. On the right, a gigantic wave made of thousands of cardboard boxes curls over a tiny round shopkeeper robot in a pink apron who looks up in shock outside a little corner shop. Palette of candy pink, coral, sunny yellow and cream. The left third of the picture is darker and uncluttered. No text, no letters, no logo, no watermark."
+  "id": "a-pulp-4",
+  "by": "anime",
+  "w": 832,
+  "h": 1216,
+  "seed": 4,
+  "prompt": "1boy, solo, mature male, adult, con artist, black fedora, short silver hair, sharp amber eyes, smirk, black three-piece suit, red necktie, white gloves, holding a sealed envelope, red wax seal, marionette strings from fingers, a humanoid robot in a cheap suit hanging from the strings below him, pulp paperback cover, vintage illustration, painterly, traditional media, visible brush strokes, aged paper, mustard yellow background, film noir, dramatic lighting, cowboy shot, masterpiece, high score, great score, absurdres"
+ },
+ {
+  "id": "a-ink-3",
+  "by": "anime",
+  "w": 832,
+  "h": 1216,
+  "seed": 3,
+  "prompt": "1boy, solo, mature male, adult, con artist, black fedora, short silver hair, sharp amber eyes, smirk, black three-piece suit, red necktie, white gloves, holding a sealed envelope, red wax seal, marionette strings from fingers, a humanoid robot in a cheap suit hanging from the strings below him, spot color, limited palette, red and black and yellow, ink, bold lines, halftone, manga cover, strong silhouettes, half of face in shadow, low angle, masterpiece, high score, great score, absurdres"
+ },
+ {
+  "id": "a-ink-4",
+  "by": "anime",
+  "w": 832,
+  "h": 1216,
+  "seed": 4,
+  "prompt": "1boy, solo, mature male, adult, con artist, black fedora, short silver hair, sharp amber eyes, smirk, black three-piece suit, red necktie, white gloves, holding a sealed envelope, red wax seal, marionette strings from fingers, a humanoid robot in a cheap suit hanging from the strings below him, spot color, limited palette, red and black and yellow, ink, bold lines, halftone, manga cover, strong silhouettes, half of face in shadow, low angle, masterpiece, high score, great score, absurdres"
+ },
+ {
+  "id": "z-seinen-3",
+  "by": "z",
+  "w": 512,
+  "h": 752,
+  "seed": 3,
+  "prompt": "Hand-drawn Japanese seinen anime key visual from the 1990s, painted cel look: heavy black ink, hard two-tone shadows, film noir light through blinds, crimson, black and mustard only. A lean con man in his forties with swept silver hair, hollow cheeks and a crooked smile under a black fedora, black three-piece suit, crimson tie, white gloves, holding up a sealed envelope with a red wax seal; thin puppet strings run from his other hand to a tired humanoid robot in a cheap suit who kneels below him. Adult, menacing, stylish; not cute, not glossy, not a cartoon for children. No text, no logo."
+ },
+ {
+  "id": "z-game-3",
+  "by": "z",
+  "w": 512,
+  "h": 752,
+  "seed": 3,
+  "prompt": "Cel-shaded 3D anime video game cinematic: thick ink outlines, hand-painted textures, hard two-tone shadows, exaggerated foreshortening, adult proportions, crimson and mustard halftone backdrop. A lean con man in his forties with swept silver hair, hollow cheeks and a crooked smile under a black fedora, black three-piece suit, crimson tie, white gloves, holding up a sealed envelope with a red wax seal; thin puppet strings run from his other hand to a tired humanoid robot in a cheap suit who kneels below him. Adult, menacing, stylish; not cute, not glossy, not a cartoon for children. No text, no logo."
+ },
+ {
+  "id": "z-paper-3",
+  "by": "z",
+  "w": 512,
+  "h": 752,
+  "seed": 3,
+  "prompt": "1950s pulp crime paperback cover painted in gouache and oil, visible brush strokes, creased aged paper, drawn with anime faces, mustard background, hard noir lighting. A lean con man in his forties with swept silver hair, hollow cheeks and a crooked smile under a black fedora, black three-piece suit, crimson tie, white gloves, holding up a sealed envelope with a red wax seal; thin puppet strings run from his other hand to a tired humanoid robot in a cheap suit who kneels below him. Adult, menacing, stylish; not cute, not glossy, not a cartoon for children. No text, no logo."
  }
 ]
