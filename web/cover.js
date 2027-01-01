@@ -1,5 +1,5 @@
 // The cover is a picture with depth: it shifts as you move, and the title stands between the man and the wall behind him.
-import { Engine } from "./wall.js?v=2";
+import { Engine } from "./wall.js?v=3";
 const cv = document.getElementById("poster"), cover = document.querySelector(".cover"), h1 = document.querySelector("h1"), calm = matchMedia("(prefers-reduced-motion: reduce)").matches, E = new Engine(cv, calm), ease = (a, b, k, dt) => a + (b - a) * (1 - Math.exp(-k * dt));
 const tall = () => cover.clientWidth / cover.clientHeight < 0.9; let up, mx = 0, my = 0, tx = 0, ty = 0, show = 0, on = false, seen = true, t0 = 0, clock = 2;
 function place() {
